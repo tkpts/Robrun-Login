@@ -1,0 +1,3173 @@
+{
+ "game": "ROB RUN",
+ "source": "client asset bundles (catalog 2026.11.12), read-only extract",
+ "note": "Prices / upgrade costs are not in client files (server-side). Fill manually.",
+ "locations": [
+  {
+   "id": "city_gas_station",
+   "title": "Gas Station",
+   "size": "Medium Business",
+   "description": "This gas station with a repair shop is the officer's favorite hangout spot.",
+   "loot": [
+    "alcohol_1",
+    "car_device_2",
+    "car_parts_5",
+    "car_parts_8"
+   ]
+  },
+  {
+   "id": "city_house_8",
+   "title": "Cottage",
+   "size": "Building",
+   "description": "A cottage in an elite neighborhood of Looty Bay.",
+   "loot": [
+    "perfume_2",
+    "baseball_card_5",
+    "comics_3",
+    "journal_5"
+   ]
+  },
+  {
+   "id": "city_weapon_shop_east",
+   "title": "Gun Shop: East",
+   "size": "Medium Business",
+   "description": "The eastern branch of the Coastal Eagle gun shop with a large selection of weapons.",
+   "loot": [
+    "rifle_ammo_1",
+    "weapon_cleaning_2",
+    "rc556_m3",
+    "weapon_trinket_3"
+   ]
+  },
+  {
+   "id": "city_pharmacy_shop_east",
+   "title": "Pharmacy",
+   "size": "Small Business",
+   "description": "A branch of the major Looty Bay pharmacy chain in the business district.",
+   "loot": [
+    "painkiller_1",
+    "condoms_3",
+    "pharma_tools_4",
+    "vial_6"
+   ]
+  },
+  {
+   "id": "SettlementHangar",
+   "title": "Hangar",
+   "size": "Building",
+   "description": "A magnet for criminals and daredevils who stop at nothing. This is where clans establish their control over the district.",
+   "loot": []
+  },
+  {
+   "id": "city_gallery",
+   "title": "Art Gallery",
+   "size": "Large Business",
+   "description": "The central art gallery in Looty Bay, displaying priceless works of art.",
+   "loot": [
+    "antique_1",
+    "antique_2",
+    "antique_4",
+    "picture_tube_3"
+   ]
+  },
+  {
+   "id": "city_electronics_store_east",
+   "title": "Electronics Store",
+   "size": "Small Business",
+   "description": "The eastern branch of the Emporium store. It sells smartphones, laptops, as well as other electronics and household appliances.",
+   "loot": [
+    "headphones_1",
+    "phone_4",
+    "console_4",
+    "laptop_4"
+   ]
+  },
+  {
+   "id": "city_hotel_grand",
+   "title": "Grand Hotel",
+   "size": "Large Business",
+   "description": "The most prestigious hotel in Looty Bay. Accommodates the most influential people.",
+   "loot": [
+    "necklace_6",
+    "watch_5",
+    "ring_6",
+    "earrings_2"
+   ]
+  },
+  {
+   "id": "city_hotel_reef",
+   "title": "Reef Hotel",
+   "size": "Medium Business",
+   "description": "The blue Reef Hotel overlooking the ocean.",
+   "loot": [
+    "toy_2",
+    "lighter_3",
+    "poker_cards_3",
+    "vinyl_1"
+   ]
+  },
+  {
+   "id": "HubBar",
+   "title": "Lair",
+   "size": "Large Business",
+   "description": "The criminal heart of the state. Bartender Lenny offers plenty of useful services, and the roulette table is a great place to find new allies.",
+   "loot": []
+  },
+  {
+   "id": "city_bank",
+   "title": "Looty Bay Bank",
+   "size": "Large Business",
+   "description": "The Central Bank of Looty Bay. Behind the doors of the city’s largest bank lies a massive vault. There’s definitely something worth stealing in there.",
+   "loot": [
+    "cash_1",
+    "gemstone_3",
+    "gold_bar_1"
+   ]
+  },
+  {
+   "id": "PlayerPlot",
+   "title": "My Base",
+   "size": "Building",
+   "description": "At your base, you can launder money, open cargo, stock up, and just catch your breath.",
+   "loot": []
+  },
+  {
+   "id": "city_parking_east",
+   "title": "Parking",
+   "size": "Building",
+   "description": "A large public parking lot. Can be a good hiding place when you're being followed.",
+   "loot": []
+  },
+  {
+   "id": "HubBunker",
+   "title": "Bunker",
+   "size": "Large Business",
+   "description": "Bunker description",
+   "loot": []
+  },
+  {
+   "id": "city_cafe_pier",
+   "title": "Ocean Breeze Café",
+   "size": "Small Business",
+   "description": "A small, cozy café on the pier.",
+   "loot": [
+    "alcohol_3",
+    "alcohol_1",
+    "alcohol_2",
+    "alcohol_5"
+   ]
+  },
+  {
+   "id": "city_jewelry_store_east",
+   "title": "Jewelry Store: East",
+   "size": "Medium Business",
+   "description": "The eastern branch of the Brittany jewelry store selling unique jewelry.",
+   "loot": [
+    "necklace_2",
+    "watch_4",
+    "ring_5",
+    "earrings_2"
+   ]
+  },
+  {
+   "id": "city_mini_market_east_bridge",
+   "title": "Convenience Store",
+   "size": "Small Business",
+   "description": "A convenience store in the business district of Looty Bay, next to the bridge.",
+   "loot": [
+    "alcohol_3",
+    "alcohol_1",
+    "alcohol_2",
+    "alcohol_5"
+   ]
+  },
+  {
+   "id": "city_hotel_seasons",
+   "title": "Seasons Hotel",
+   "size": "Medium Business",
+   "description": "The yellow Seasons Hotel overlooking the pier.",
+   "loot": [
+    "toy_2",
+    "lighter_3",
+    "poker_cards_3",
+    "vinyl_1"
+   ]
+  },
+  {
+   "id": "DrugsLab",
+   "title": "Lenny's Motel",
+   "size": "Large Business",
+   "description": "A central attraction for criminals from all over the state.",
+   "loot": []
+  },
+  {
+   "id": "city_house_6",
+   "title": "Cottage",
+   "size": "Building",
+   "description": "A cottage in an elite neighborhood of Looty Bay.",
+   "loot": [
+    "perfume_2",
+    "baseball_card_5",
+    "comics_3",
+    "journal_5"
+   ]
+  },
+  {
+   "id": "city_pharmacy_shop_west",
+   "title": "Pharmacy",
+   "size": "Small Business",
+   "description": "A branch of the major Looty Bay pharmacy chain in the resort area.",
+   "loot": [
+    "painkiller_1",
+    "condoms_3",
+    "pharma_tools_4",
+    "vial_5"
+   ]
+  },
+  {
+   "id": "city_weapon_shop_west",
+   "title": "Gun Shop: West",
+   "size": "Medium Business",
+   "description": "The western branch of the Coastal Eagle gun shop with a large selection of weapons.",
+   "loot": [
+    "rifle_ammo_1",
+    "weapon_cleaning_2",
+    "rc556_m3",
+    "weapon_trinket_3"
+   ]
+  },
+  {
+   "id": "city_electronics_store_west",
+   "title": "Electronics Store",
+   "size": "Medium Business",
+   "description": "The western branch of the Emporium store. It sells smartphones, laptops, as well as other electronics and household appliances.",
+   "loot": [
+    "headphones_1",
+    "phone_4",
+    "console_4",
+    "laptop_4"
+   ]
+  },
+  {
+   "id": "CharacterPlot",
+   "title": "Plot Plan",
+   "size": "Building",
+   "description": "Someone else's base. With the right skills, it can be robbed.",
+   "loot": []
+  },
+  {
+   "id": "city_hospital",
+   "title": "Hospital",
+   "size": "Building",
+   "description": "Looty Bay's general hospital.",
+   "loot": []
+  },
+  {
+   "id": "city_parking",
+   "title": "Parking",
+   "size": "Building",
+   "description": "A large public parking lot. Can be a good hiding place when you're being followed.",
+   "loot": []
+  },
+  {
+   "id": "city_equipment_store_east",
+   "title": "Equipment Store: East",
+   "size": "Small Business",
+   "description": "Here you can purchase munitions and protective gear.",
+   "loot": [
+    "equipment_2",
+    "burner_2",
+    "equipment_11",
+    "vest3_m3"
+   ]
+  },
+  {
+   "id": "city_police_station",
+   "title": "Police Station",
+   "size": "Building",
+   "description": "Central Police Department of Looty Bay. A bastion of law and order where you can join the force or pick up a powerful arsenal from the confiscated goods warehouse.",
+   "loot": [
+    "cash_1",
+    "drugs_1",
+    "rc556_m3"
+   ]
+  },
+  {
+   "id": "city_cafe_east",
+   "title": "Rusty Burgers Café",
+   "size": "Small Business",
+   "description": "A cozy burger place in the business district of Looty Bay.",
+   "loot": [
+    "alcohol_3",
+    "alcohol_1",
+    "alcohol_2",
+    "alcohol_5"
+   ]
+  },
+  {
+   "id": "city_jewelry_store_west",
+   "title": "Jewelry Store: West",
+   "size": "Medium Business",
+   "description": "The western branch of the Brittany jewelry store selling unique jewelry.",
+   "loot": [
+    "necklace_2",
+    "watch_4",
+    "ring_5",
+    "earrings_2"
+   ]
+  },
+  {
+   "id": "MovePlot",
+   "title": "Land Plot",
+   "size": "Building Spot",
+   "description": "A land plot suitable for building or relocating a base.",
+   "loot": []
+  },
+  {
+   "id": "city_equipment_store_west",
+   "title": "Equipment Store: West",
+   "size": "Small Business",
+   "description": "Here you can purchase munitions and protective gear.",
+   "loot": [
+    "equipment_2",
+    "burner_2",
+    "equipment_11",
+    "vest3_m3"
+   ]
+  },
+  {
+   "id": "city_drug_house",
+   "title": "Cottage",
+   "size": "Building",
+   "description": "A cottage in an elite neighborhood. Rumor has it that its owner was very fond of all kinds of exotic plants.",
+   "loot": [
+    "perfume_2",
+    "comics_2",
+    "drugs_1",
+    "journal_4"
+   ]
+  },
+  {
+   "id": "city_mini_market_east",
+   "title": "Convenience Store",
+   "size": "Small Business",
+   "description": "A convenience store in the business district of Looty Bay.",
+   "loot": [
+    "alcohol_3",
+    "alcohol_1",
+    "alcohol_2",
+    "alcohol_5"
+   ]
+  },
+  {
+   "id": "city_luxury_cottage",
+   "title": "Elite Cottage",
+   "size": "Building",
+   "description": "A house that embodies the highest standard of luxury and respectability.",
+   "loot": [
+    "perfume_2",
+    "baseball_card_5",
+    "comics_3",
+    "journal_5"
+   ]
+  },
+  {
+   "id": "city_strip_club",
+   "title": "Strip Club",
+   "size": "Large Business",
+   "description": "A club where you can relax both your soul and your senses.",
+   "loot": [
+    "cash_1",
+    "poker_cards_2",
+    "condoms_4",
+    "alcohol_5"
+   ]
+  },
+  {
+   "id": "city_mansion",
+   "title": "Noble's Mansion",
+   "size": "Building",
+   "description": "A luxurious and expensive mansion in an elite neighborhood.",
+   "loot": [
+    "perfume_2",
+    "baseball_card_5",
+    "comics_3",
+    "journal_5"
+   ]
+  },
+  {
+   "id": "city_mini_market_west",
+   "title": "Convenience Store",
+   "size": "Small Business",
+   "description": "A convenience store in the resort area of Looty Bay.",
+   "loot": [
+    "alcohol_3",
+    "alcohol_1",
+    "alcohol_2",
+    "alcohol_5"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "afak_1",
+   "name": "AFAK",
+   "description": "A personal tactical first aid kit.",
+   "category": "afak"
+  },
+  {
+   "id": "alcohol_1",
+   "name": "Black Pirate Bottle",
+   "description": "Booze for those who have nothing to lose.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_10",
+   "name": "Old Pocket Bottle",
+   "description": "Burns your throat, but the fence will like it.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_11",
+   "name": "Rosefield Bottle",
+   "description": "Looks expensive, smells pleasant. Fences buy it just for the pretty label.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_12",
+   "name": "Krystal Authority Bottle",
+   "description": "A top-shelf bar classic. Sells fast and brings easy money.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_13",
+   "name": "Amber Shift Bottle",
+   "description": "Elite booze. It's stored for years until someone shows up with a bag.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_14",
+   "name": "Velvet Dynasty Bottle",
+   "description": "Century-old aging and an elegant bottle. Liquid gold for rich collectors.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_15",
+   "name": "King’s Reserve Bottle",
+   "description": "A rarity from a private collection. The fence would open his safe for a bottle like this without asking any questions.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_2",
+   "name": "Happy Forester Bottle",
+   "description": "When you only have loose change in your pockets, but you need to switch your mind off, and fast.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_3",
+   "name": "Diamond Breeze Bottle",
+   "description": "The bottle looks more expensive than its contents.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_4",
+   "name": "Krystal Light Bottle",
+   "description": "Tastes like water, but the price is high.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_5",
+   "name": "Golden Jaguar Bottle",
+   "description": "Opening it would be a waste. The bottle will fetch a higher price from collectors if it remains unopened.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_6",
+   "name": "Eclipse Bottle",
+   "description": "Smells like oak and big money.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_7",
+   "name": "Fine Wine Bottle",
+   "description": "The wine is cheap, but the label feigns luxury.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_8",
+   "name": "Severka Bottle",
+   "description": "Harsh rotgut for the poor. The fence will only give loose change for it.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_9",
+   "name": "Omega Bottle",
+   "description": "Cheap rotgut. I take it only if there's space left in my bag.",
+   "category": "alcohol"
+  },
+  {
+   "id": "alcohol_box_1",
+   "name": "Alcohol",
+   "description": "Cheap booze from a regular grocery store.",
+   "category": "alcohol_box"
+  },
+  {
+   "id": "antique_1",
+   "name": "Deity Statue",
+   "description": "Looks quite friendly. I hope it'll bring me luck in the form of cash.",
+   "category": "antique"
+  },
+  {
+   "id": "antique_2",
+   "name": "Golden Cat Statue",
+   "description": "Heavy, tasteless, and made entirely of gold. My favorite cat breed.",
+   "category": "antique"
+  },
+  {
+   "id": "antique_3",
+   "name": "Wooden Figure",
+   "description": "Looks like art, burns like firewood. I won't get much money for it.",
+   "category": "antique"
+  },
+  {
+   "id": "antique_4",
+   "name": "Stone Maiden Statue",
+   "description": "The face is ugly, but it's got some nice embellishments. Antique collectors would kill for this.",
+   "category": "antique"
+  },
+  {
+   "id": "antique_5",
+   "name": "Wooden Totem",
+   "description": "A cheap copy for tourists. The only scary thing about it is its poor quality.",
+   "category": "antique"
+  },
+  {
+   "id": "antique_6",
+   "name": "Copper Pitcher",
+   "description": "A fake antique. It's buried underground for a week to be foisted on experts.",
+   "category": "antique"
+  },
+  {
+   "id": "antique_set_1",
+   "name": "Cheap Antiques",
+   "description": "Someone tried to fix this junk with instant glue. Collectors will just laugh at me if I show up with something like this.",
+   "category": "antique_set"
+  },
+  {
+   "id": "apscalar_m1",
+   "name": "AP Scalar Mk1",
+   "description": "A modern improved, submachine gun.",
+   "category": "apscalar"
+  },
+  {
+   "id": "apscalar_m2",
+   "name": "AP Scalar Mk2",
+   "description": "",
+   "category": "apscalar"
+  },
+  {
+   "id": "apscalar_m3",
+   "name": "AP Scalar Mk3",
+   "description": "",
+   "category": "apscalar"
+  },
+  {
+   "id": "armor_plate_1",
+   "name": "Steel Plate",
+   "description": "Restores the integrity of body armor.",
+   "category": "armor_plate"
+  },
+  {
+   "id": "auto_flipper_1",
+   "name": "Jammer",
+   "description": "A compact, calibrated lockpicking tool. Allows stealing the exhibit at the Grand Hotel. Works silently and quickly.",
+   "category": "auto_flipper"
+  },
+  {
+   "id": "baseball_card_1",
+   "name": "Eason McKinley Card",
+   "description": "The Holy Grail. Don't breathe on it and don't bend the corners. This is my retirement plan right here.",
+   "category": "baseball_card"
+  },
+  {
+   "id": "baseball_card_2",
+   "name": "Damon Strickland Card",
+   "description": "The rookie of the season. Worth mere pennies for now, but who knows?",
+   "category": "baseball_card"
+  },
+  {
+   "id": "baseball_card_3",
+   "name": "Maxwell Rivers Card",
+   "description": "A perfectly average player. Nothing special, but the fans will buy it anyway.",
+   "category": "baseball_card"
+  },
+  {
+   "id": "baseball_card_4",
+   "name": "Trent Carver Card",
+   "description": "I remember the scandal involving this guy. A dirty reputation always raises the price.",
+   "category": "baseball_card"
+  },
+  {
+   "id": "baseball_card_5",
+   "name": "Bradley Sanderson Card",
+   "description": "You can buy a used car for the same price as this piece of cardboard.",
+   "category": "baseball_card"
+  },
+  {
+   "id": "baseball_card_6",
+   "name": "Harley Wanger Card",
+   "description": "Just junk to me, but a fortune to a collector.",
+   "category": "baseball_card"
+  },
+  {
+   "id": "blade_1",
+   "name": "Imperial Collectible Knife",
+   "description": "D2 steel. Cuts perfectly. So beautiful I don't even want to use it.",
+   "category": "blade"
+  },
+  {
+   "id": "blade_2",
+   "name": "Aeron Collectible Knife",
+   "description": "Titanium and swag. Too clean for my work, better to sell it.",
+   "category": "blade"
+  },
+  {
+   "id": "blade_3",
+   "name": "Streamline Collectible Knife",
+   "description": "Nothing but the essentials. Easy to hide in a boot. A valuable item for sale.",
+   "category": "blade"
+  },
+  {
+   "id": "blade_4",
+   "name": "Cyber Collectible Knife",
+   "description": "Has a carbon blade. Looks like a prop from a sci-fi movie.",
+   "category": "blade"
+  },
+  {
+   "id": "blade_5",
+   "name": "Nightfall Collectible Knife",
+   "description": "It's not just a weapon, but a piece of art. I'll hit the jackpot if I don't ruin the packaging.",
+   "category": "blade"
+  },
+  {
+   "id": "blade_6",
+   "name": "Shade Collectible Knife",
+   "description": "You can tell right away that it's handmade. A knife like this is valued for more than just its sharpness.",
+   "category": "blade"
+  },
+  {
+   "id": "bolt_cutter_1",
+   "name": "Bolt Cutter",
+   "description": "Can be used to cut the power line in a settlement.",
+   "category": "bolt_cutter"
+  },
+  {
+   "id": "burner_1",
+   "name": "Camping Stove",
+   "description": "It hisses and smokes half of the time. A heavy piece of junk that will bring me some loose change at best.",
+   "category": "burner"
+  },
+  {
+   "id": "burner_2",
+   "name": "Field Stove",
+   "description": "Steady flame. I've warmed up my food already, and this thing is easy to turn into quick cash.",
+   "category": "burner"
+  },
+  {
+   "id": "burner_3",
+   "name": "High-precision Stove",
+   "description": "Fine flame adjustment. Clog the delicate nozzle and you'll lose a ton of money. Better sell it to the experts right away.",
+   "category": "burner"
+  },
+  {
+   "id": "bush_drugs_1",
+   "name": "Harvest Bag",
+   "description": "A dense harvest with a characteristic smell. It's very tempting to keep it for myself, but selling this product in bulk is far more profitable.",
+   "category": "bush_drugs"
+  },
+  {
+   "id": "camera_1",
+   "name": "EOS 900 Camera",
+   "description": "Takes worse pictures than an old phone. It's only good as a beer coaster.",
+   "category": "camera"
+  },
+  {
+   "id": "camera_2",
+   "name": "ISE S770 Camera",
+   "description": "A regular point-and-shoot. Made of cheap plastic, but it'll do for blackmailing.",
+   "category": "camera"
+  },
+  {
+   "id": "camera_3",
+   "name": "CIRCUM 360 Camera",
+   "description": "Sees everything. Perfect for filming your arrest in 4K.",
+   "category": "camera"
+  },
+  {
+   "id": "car_cargo_1",
+   "name": "Cargo Rack",
+   "description": "Increases cargo capacity. The installed modification will not drop upon death.",
+   "category": "car_cargo"
+  },
+  {
+   "id": "car_cargo_2",
+   "name": "Reinforced Cargo Rack",
+   "description": "Significantly increases cargo capacity. The installed modification will not drop upon death.",
+   "category": "car_cargo"
+  },
+  {
+   "id": "car_device_1",
+   "name": "Affordable Dashcam",
+   "description": "A simple dashcam. It's not the best, but it's definitely worth the money.",
+   "category": "car_device"
+  },
+  {
+   "id": "car_device_2",
+   "name": "Dashcam",
+   "description": "Looks pretty good. Could get a decent amount of money for one like this.",
+   "category": "car_device"
+  },
+  {
+   "id": "car_device_3",
+   "name": "Premium Dashcam",
+   "description": "Pricey. People don't buy these if they're trying to save money",
+   "category": "car_device"
+  },
+  {
+   "id": "car_device_4",
+   "name": "Cheap Car Stereo",
+   "description": "Just a regular car stereo. I'm sure there's someone out there who could use one.",
+   "category": "car_device"
+  },
+  {
+   "id": "car_device_5",
+   "name": "Car Stereo",
+   "description": "A pretty good car stereo. A popular model like this is always in demand.",
+   "category": "car_device"
+  },
+  {
+   "id": "car_device_6",
+   "name": "Premium Car Stereo",
+   "description": "A high-quality car stereo. People are willing to pay for good sound.",
+   "category": "car_device"
+  },
+  {
+   "id": "car_ecu_1",
+   "name": "ECU",
+   "description": "Provides better performance. The installed modification will not drop upon death.",
+   "category": "car_ecu"
+  },
+  {
+   "id": "car_ecu_2",
+   "name": "Improved ECU",
+   "description": "Significantly boosts engine performance. The installed modification will not drop upon death.",
+   "category": "car_ecu"
+  },
+  {
+   "id": "car_ecu_3",
+   "name": "High-performance ECU",
+   "description": "Boosts engine performance to the maximum. The installed modification will not drop upon death.",
+   "category": "car_ecu"
+  },
+  {
+   "id": "car_engine_cooling_1",
+   "name": "Intercooler",
+   "description": "Ensures better engine performance under high load. The installed modification will not drop upon death.",
+   "category": "car_engine_cooling"
+  },
+  {
+   "id": "car_engine_cooling_2",
+   "name": "Improved Intercooler",
+   "description": "Significantly improves engine performance under high load. The installed modification will not drop upon death.",
+   "category": "car_engine_cooling"
+  },
+  {
+   "id": "car_garage_1",
+   "name": "Car Garage",
+   "description": "A small garage with a parking place. Additional storage items can be placed here.",
+   "category": "car_garage"
+  },
+  {
+   "id": "car_garage_2",
+   "name": "Large Car Garage",
+   "description": "A large garage with two parking spaces. Additional storage items can be placed here.",
+   "category": "car_garage"
+  },
+  {
+   "id": "car_inventory_1",
+   "name": "Trunk Bags",
+   "description": "Increases trunk capacity. The installed modification will not drop upon death.",
+   "category": "car_inventory"
+  },
+  {
+   "id": "car_inventory_2",
+   "name": "Large Trunk Bags",
+   "description": "Significantly increases trunk capacity. The installed modification will not drop upon death.",
+   "category": "car_inventory"
+  },
+  {
+   "id": "car_inventory_3",
+   "name": "Spacious Trunk Bags",
+   "description": "Increases trunk capacity to the maximum. The installed modification will not drop upon death.",
+   "category": "car_inventory"
+  },
+  {
+   "id": "car_parts_5",
+   "name": "car_parts_5",
+   "description": "",
+   "category": "car_parts"
+  },
+  {
+   "id": "car_parts_8",
+   "name": "car_parts_8",
+   "description": "",
+   "category": "car_parts"
+  },
+  {
+   "id": "car_parts_parts_1",
+   "name": "Royal Motors Emblem",
+   "description": "I often see cars of this brand in the city, but none have this emblem.",
+   "category": "car_parts_parts"
+  },
+  {
+   "id": "car_parts_parts_2",
+   "name": "Car Headlight",
+   "description": "Blindingly bright. Better sell it.",
+   "category": "car_parts_parts"
+  },
+  {
+   "id": "car_parts_parts_3",
+   "name": "Jack",
+   "description": "A heavy piece of metal. Can lift a car, but I prefer to use car lifts.",
+   "category": "car_parts_parts"
+  },
+  {
+   "id": "car_parts_parts_4",
+   "name": "DW-04",
+   "description": "Gets rid of hinge squeak. I should sell it to someone who repairs doors after I break them.",
+   "category": "car_parts_parts"
+  },
+  {
+   "id": "car_parts_parts_5",
+   "name": "Steering Wheel",
+   "description": "Hopefully, the airbag is intact. The thing wasn't easy to remove, but the demand for those is insane.",
+   "category": "car_parts_parts"
+  },
+  {
+   "id": "car_parts_parts_6",
+   "name": "Spark Plugs",
+   "description": "They might seem small, but you won't get very far without them. It certainly can't hurt to have a spare one.",
+   "category": "car_parts_parts"
+  },
+  {
+   "id": "car_parts_parts_7",
+   "name": "Car Compressor",
+   "description": "A well-built air compressor. A useful thing all around. Won't be hard to find a buyer for it.",
+   "category": "car_parts_parts"
+  },
+  {
+   "id": "car_parts_parts_8",
+   "name": "Premium Car Compressor",
+   "description": "An expensive model. People usually buy one of those just once, and it lasts a long time.",
+   "category": "car_parts_parts"
+  },
+  {
+   "id": "car_police_radio_1",
+   "name": "Police Radio",
+   "description": "Helps track nearby patrol cars and the Looty Bay encounter feed. The installed modification will not drop upon death.",
+   "category": "car_police_radio"
+  },
+  {
+   "id": "car_spare_parts_1",
+   "name": "Car Parts",
+   "description": "A pile of oily metal. Weighs a ton but is worth very little.",
+   "category": "car_spare_parts"
+  },
+  {
+   "id": "car_steering_rack_1",
+   "name": "Steering Rack",
+   "description": "Improves handling and control. The installed modification will not drop upon death.",
+   "category": "car_steering_rack"
+  },
+  {
+   "id": "car_steering_rack_2",
+   "name": "Reinforced Steering Rack",
+   "description": "Significantly improves handling and control. The installed modification will not drop upon death.",
+   "category": "car_steering_rack"
+  },
+  {
+   "id": "car_suspension_1",
+   "name": "Brake Rotor",
+   "description": "Improves stability and tire traction. The installed modification will not drop upon death.",
+   "category": "car_suspension"
+  },
+  {
+   "id": "car_suspension_2",
+   "name": "Racing Rotor",
+   "description": "Significantly improves stability and tire traction. The installed modification will not drop upon death.",
+   "category": "car_suspension"
+  },
+  {
+   "id": "car_trinket_1",
+   "name": "Hanging Dice",
+   "description": "A common car accessory. It doesn't cost much, but it does have character.",
+   "category": "car_trinket"
+  },
+  {
+   "id": "car_trinket_2",
+   "name": "Air Freshener",
+   "description": "It smells better than most cars I've been in.",
+   "category": "car_trinket"
+  },
+  {
+   "id": "car_trinket_3",
+   "name": "Car Perfume",
+   "description": "It's a small thing, but nice scents are always in demand.",
+   "category": "car_trinket"
+  },
+  {
+   "id": "car_trinket_4",
+   "name": "Racer Keychain",
+   "description": "Just a trinket, but car enthusiasts have their own opinions on things like this.",
+   "category": "car_trinket"
+  },
+  {
+   "id": "car_trinket_5",
+   "name": "Pit Bull Bobblehead",
+   "description": "A funny-looking figurine. I'm sure I can find someone who'd want to put it on their dash.",
+   "category": "car_trinket"
+  },
+  {
+   "id": "car_trinket_6",
+   "name": "Plush Car Charm",
+   "description": "Some people like decorating their car interior with plushies like this. Who am I to judge?",
+   "category": "car_trinket"
+  },
+  {
+   "id": "car_turbocharger_1",
+   "name": "Turbo Kit",
+   "description": "Boosts engine power. The installed modification will not drop upon death.",
+   "category": "car_turbocharger"
+  },
+  {
+   "id": "car_turbocharger_2",
+   "name": "Improved Turbo Kit",
+   "description": "Significantly boosts engine power. The installed modification will not drop upon death.",
+   "category": "car_turbocharger"
+  },
+  {
+   "id": "cargo_alcohol_grade_1",
+   "name": "Contraband Cargo",
+   "description": "Damaged packaging with suspicious contents. Can be repacked at a Contraband Workbench.",
+   "category": "cargo_alcohol_grade"
+  },
+  {
+   "id": "cargo_alcohol_grade_2",
+   "name": "Premium Cargo",
+   "description": "Cheap booze in nice packaging. Can be sold in Looty Bay for more than it's actually worth just because it looks presentable.",
+   "category": "cargo_alcohol_grade"
+  },
+  {
+   "id": "cargo_alcohol_grade_3",
+   "name": "Rarity Cargo",
+   "description": "Cheap booze in luxurious packaging. Can be sold in Looty Bay for more than it's actually worth just because it looks presentable.",
+   "category": "cargo_alcohol_grade"
+  },
+  {
+   "id": "cargo_bush_growing_1",
+   "name": "Growing Bush",
+   "description": "An exotic plant that requires time and care to develop its valuable qualities. Grown in a Grow Room.",
+   "category": "cargo_bush_growing"
+  },
+  {
+   "id": "cargo_bush_mature_1",
+   "name": "Mature Bush",
+   "description": "A fully matured plant ready for harvesting. Has a recognizable aroma to it.",
+   "category": "cargo_bush_mature"
+  },
+  {
+   "id": "cargo_charge_workbench_lab_freezer_1",
+   "name": "Industrial Freezer",
+   "description": "A specialized deep freezer for converting liquid into a solid crystalline structure.",
+   "category": "cargo_charge_workbench_lab_freezer"
+  },
+  {
+   "id": "cargo_charge_workbench_lab_freezer_2",
+   "name": "Industrial Freezer",
+   "description": "A specialized deep freezer for converting liquid into a solid crystalline structure.",
+   "category": "cargo_charge_workbench_lab_freezer"
+  },
+  {
+   "id": "cargo_charge_workbench_lab_freezer_3",
+   "name": "Industrial Freezer",
+   "description": "A specialized deep freezer for converting liquid into a solid crystalline structure.",
+   "category": "cargo_charge_workbench_lab_freezer"
+  },
+  {
+   "id": "cargo_contraband_bag_1",
+   "name": "Illegal Electronics",
+   "description": "Contraband cargo filled with valuable goods. Someone in Looty Bay will pay good money for it.",
+   "category": "cargo_contraband_bag"
+  },
+  {
+   "id": "cargo_contraband_bag_2",
+   "name": "Illegal Alcohol",
+   "description": "Contraband cargo filled with valuable goods. Someone in Looty Bay will pay good money for it.",
+   "category": "cargo_contraband_bag"
+  },
+  {
+   "id": "cargo_drugbag_1",
+   "name": "Pure Powder Bag",
+   "description": "A bag stuffed with packages of pure Powder. More valuable than basic Powder.",
+   "category": "cargo_drugbag"
+  },
+  {
+   "id": "cargo_drugbag_2",
+   "name": "Perfect Powder Bag",
+   "description": "A bag stuffed with packages of perfect Powder. Impeccably produced, top-quality stuff. Paid for accordingly, at the highest price.",
+   "category": "cargo_drugbag"
+  },
+  {
+   "id": "cargo_exchange_workbench_1",
+   "name": "Contraband Workbench",
+   "description": "Allows you to repack contraband cargo from Looty Bay, Lenny’s Motel, or the Distribution Center into more expensive cargo for sale.",
+   "category": "cargo_exchange_workbench"
+  },
+  {
+   "id": "cargo_exchange_workbench_speedup_upgrade_1",
+   "name": "Label Printer",
+   "description": "Can be placed on a Contraband Workbench.",
+   "category": "cargo_exchange_workbench_speedup_upgrade"
+  },
+  {
+   "id": "cargo_hard_crystal_1",
+   "name": "Hard Crystals",
+   "description": "Valuable as is, but can also be packaged at a Lab Bench for retail sale.",
+   "category": "cargo_hard_crystal"
+  },
+  {
+   "id": "cargo_hard_crystal_2",
+   "name": "Hard Crystals",
+   "description": "Valuable as is, but can also be packaged at a Lab Bench for retail sale.",
+   "category": "cargo_hard_crystal"
+  },
+  {
+   "id": "cargo_hard_crystal_3",
+   "name": "Hard Crystals",
+   "description": "Valuable as is, but can also be packaged at a Lab Bench for retail sale.",
+   "category": "cargo_hard_crystal"
+  },
+  {
+   "id": "cargo_open_workbench_1",
+   "name": "Cargo Workbench",
+   "description": "A workbench with tools for opening cargo.",
+   "category": "cargo_open_workbench"
+  },
+  {
+   "id": "cargo_open_workbench_circular_saw_1",
+   "name": "Cargo Saw",
+   "description": "A circular saw for faster cargo opening. This tool can be used to upgrade a Cargo Workbench.",
+   "category": "cargo_open_workbench_circular_saw"
+  },
+  {
+   "id": "cargo_open_workbench_lab_table_1",
+   "name": "Lab Table",
+   "description": "An equipped workbench for processing and crushing finished crystals into small pieces.",
+   "category": "cargo_open_workbench_lab_table"
+  },
+  {
+   "id": "cargo_open_workbench_plasma_cutter_1",
+   "name": "Plasma Cargo Cutter",
+   "description": "An efficient tool for opening cargo. This tool can be used to upgrade a Cargo Workbench.",
+   "category": "cargo_open_workbench_plasma_cutter"
+  },
+  {
+   "id": "cargo_open_workbench_slot_1",
+   "name": "Bench Vise",
+   "description": "A stationary mechanical vise to expand Cargo Workbench slots.",
+   "category": "cargo_open_workbench_slot"
+  },
+  {
+   "id": "cargo_open_workbench_toolbox_1",
+   "name": "Locksmith Tools",
+   "description": "A set that includes everything you need to open cargo. Will speed up your work a little. This set can be used to improve a Cargo Workbench.",
+   "category": "cargo_open_workbench_toolbox"
+  },
+  {
+   "id": "cargo_reagents_2",
+   "name": "Quality Reagents",
+   "description": "Used for making higher quality crystals at a Chemical Lab.",
+   "category": "cargo_reagents"
+  },
+  {
+   "id": "cargo_soft_crystal_1",
+   "name": "Crystalline Concentrate",
+   "description": "A highly purified concentrated solution. Requires freezing in an Industrial Freezer to stabilize its structure.",
+   "category": "cargo_soft_crystal"
+  },
+  {
+   "id": "cargo_soft_crystal_2",
+   "name": "Crystalline Concentrate",
+   "description": "A highly purified concentrated solution. Requires freezing in an Industrial Freezer to stabilize its structure.",
+   "category": "cargo_soft_crystal"
+  },
+  {
+   "id": "cargo_soft_crystal_3",
+   "name": "Crystalline Concentrate",
+   "description": "A highly purified concentrated solution. Requires freezing in an Industrial Freezer to stabilize its structure.",
+   "category": "cargo_soft_crystal"
+  },
+  {
+   "id": "cargo_suitcase_2",
+   "name": "Blue Suitcase",
+   "description": "",
+   "category": "cargo_suitcase"
+  },
+  {
+   "id": "cargo_suitcase_3",
+   "name": "Red Suitcase",
+   "description": "",
+   "category": "cargo_suitcase"
+  },
+  {
+   "id": "cargo_weapon_box_1",
+   "name": "Weapon Parts Box",
+   "description": "Contraband weapons. Can be opened at a Cargo Workbench.",
+   "category": "cargo_weapon_box"
+  },
+  {
+   "id": "cash_1",
+   "name": "Cash",
+   "description": "Spend dirty cash on the Black Market or on developing Shipments.\nAdditionally, you can load it onto the Laundering Desk to transfer it to your bank account.",
+   "category": "cash"
+  },
+  {
+   "id": "cb45_m1",
+   "name": "CB45 Mk1",
+   "description": "A versatile and reliable submachine gun.",
+   "category": "cb45"
+  },
+  {
+   "id": "cb45_m2",
+   "name": "CB45 Mk2",
+   "description": "",
+   "category": "cb45"
+  },
+  {
+   "id": "cb45_m3",
+   "name": "CB45 Mk3",
+   "description": "",
+   "category": "cb45"
+  },
+  {
+   "id": "cigar_1",
+   "name": "Lucky Shot Cigarettes",
+   "description": "Rough on the throat like sandpaper. The choice for those who can't afford decent tobacco.",
+   "category": "cigar"
+  },
+  {
+   "id": "cigar_2",
+   "name": "Old Huba Cigars",
+   "description": "Greasy, smelly, expensive. They reek of power and corruption.",
+   "category": "cigar"
+  },
+  {
+   "id": "cigar_3",
+   "name": "KeKe Cigarettes",
+   "description": "It's not exactly a cheap habit. It's a good thing you can sell them for good money.",
+   "category": "cigar"
+  },
+  {
+   "id": "clan_alarm_1",
+   "name": "Alarm System",
+   "description": "Can be placed in the structure's Security System slot and notifies the owner and their entire clan when breaching begins.",
+   "category": "clan_alarm"
+  },
+  {
+   "id": "collection_reward_cargo_2",
+   "name": "Collection Crate",
+   "description": "A collection of uncommon items. A complete collection is worth more than individual items. Can be sold for a decent price.",
+   "category": "collection_reward_cargo"
+  },
+  {
+   "id": "collection_reward_cargo_3",
+   "name": "Rare Collection Crate",
+   "description": "A collection of rare items is more valuable than a collection of common items. A complete collection is worth more than individual items. Can be sold for a high price.",
+   "category": "collection_reward_cargo"
+  },
+  {
+   "id": "collection_reward_cargo_4",
+   "name": "Unique Collection Crate",
+   "description": "A collection of the most valuable, unique items. A complete collection is worth more than individual items. Can be sold for a very high price.",
+   "category": "collection_reward_cargo"
+  },
+  {
+   "id": "collection_upgrade_1",
+   "name": "Additional Collection",
+   "description": "A document with a list of additional items for the Collection Table.",
+   "category": "collection_upgrade"
+  },
+  {
+   "id": "collection_upgrade_2",
+   "name": "Special Collection",
+   "description": "A document with a list of special items for the Collection Table.",
+   "category": "collection_upgrade"
+  },
+  {
+   "id": "collection_upgrade_3",
+   "name": "Unique Collection",
+   "description": "A folder with a list of unique items for the Collection Table.",
+   "category": "collection_upgrade"
+  },
+  {
+   "id": "comics_1",
+   "name": "HELGRIM Comic Book",
+   "description": "Pictures of wussies in tights. Kind of lame, but the first edition costs serious money.",
+   "category": "comics"
+  },
+  {
+   "id": "comics_2",
+   "name": "TADASHI Comic Book",
+   "description": "A ninja comic book. Geeks' favorite pulp fiction.",
+   "category": "comics"
+  },
+  {
+   "id": "comics_3",
+   "name": "DIGITAL SOUL Comic Book",
+   "description": "A story about robots with souls. Now that I think about it, I've met ATMs more humane than some people.",
+   "category": "comics"
+  },
+  {
+   "id": "comics_4",
+   "name": "KAIRO Comic Book",
+   "description": "A social drama in the form of a comic book. Depressing, but collectors pay good money for that.",
+   "category": "comics"
+  },
+  {
+   "id": "comics_5",
+   "name": "MASK Comic Book",
+   "description": "A rare issue. Still sealed. If I open it to read, the price will drop by half.",
+   "category": "comics"
+  },
+  {
+   "id": "condoms_1",
+   "name": "Burex Condoms",
+   "description": "Cheap condoms. Use at your own risk.",
+   "category": "condoms"
+  },
+  {
+   "id": "condoms_2",
+   "name": "Context Condoms",
+   "description": "All stuff and no fluff. Protection for a matter of minutes.",
+   "category": "condoms"
+  },
+  {
+   "id": "condoms_3",
+   "name": "Zipit Condoms",
+   "description": "In and out. For those who are always in a rush.",
+   "category": "condoms"
+  },
+  {
+   "id": "condoms_4",
+   "name": "LUX Condoms",
+   "description": "As thin as my wallet after an encounter with a police officer. Can barely feel them.",
+   "category": "condoms"
+  },
+  {
+   "id": "condoms_5",
+   "name": "Playgirl Condoms",
+   "description": "The best you can buy. Or steal.",
+   "category": "condoms"
+  },
+  {
+   "id": "console_1",
+   "name": "Key-Ten-Do Console",
+   "description": "A portable time killer. Great for staying awake during a long stakeout.",
+   "category": "console"
+  },
+  {
+   "id": "console_2",
+   "name": "X-STATION Console",
+   "description": "Has a stylish white case. It glows too brightly in the dark, though, which is bad news for a thief.",
+   "category": "console"
+  },
+  {
+   "id": "console_3",
+   "name": "ZTX Console",
+   "description": "New generation. It's a scarce item, which is why gamers would sell their souls to the devil for it.",
+   "category": "console"
+  },
+  {
+   "id": "console_4",
+   "name": "G-Cube Console",
+   "description": "Limited edition. A gold mine for scalpers.",
+   "category": "console"
+  },
+  {
+   "id": "console_5",
+   "name": "X-STATION VR Console",
+   "description": "A virtual reality headset. People put it on but forget to lock their doors. Which is convenient.",
+   "category": "console"
+  },
+  {
+   "id": "decoder_1",
+   "name": "Decoder",
+   "description": "A disposable device for breaking into other people's structures. Reduces the structure's defense level by the amount of breaching. Can be bartered.",
+   "category": "decoder"
+  },
+  {
+   "id": "decoder_3",
+   "name": "Decoder",
+   "description": "A disposable device for breaking into other people's structures. Reduces the structure's defense level by the amount of breaching.",
+   "category": "decoder"
+  },
+  {
+   "id": "defense_module_1",
+   "name": "Electronic Fuse",
+   "description": "Increases the structure's defense level when installed in a Security System slot.",
+   "category": "defense_module"
+  },
+  {
+   "id": "defense_module_2",
+   "name": "Electronic Fuse",
+   "description": "Increases the structure's defense level when installed in a Security System slot. Can be bartered.",
+   "category": "defense_module"
+  },
+  {
+   "id": "dildo_1",
+   "name": "Exotic Tool",
+   "description": "A weird-looking thing. Seems dangerous. Maybe it's for torture, or maybe for something else.",
+   "category": "dildo"
+  },
+  {
+   "id": "dp9_m1",
+   "name": "DP-9 Mk1",
+   "description": "A versatile semi-automatic pistol.",
+   "category": "dp9"
+  },
+  {
+   "id": "drill_1",
+   "name": "Drill",
+   "description": "A tool for breaking into Bank Vaults. Takes a lot of time to do its job and is very noisy.",
+   "category": "drill"
+  },
+  {
+   "id": "drm14_m1",
+   "name": "DRM-14 Mk1",
+   "description": "A long-range rifle.",
+   "category": "drm14"
+  },
+  {
+   "id": "drugs_1",
+   "name": "Powder",
+   "description": "Strong, expensive stuff. Apparently, not for baking.",
+   "category": "drugs"
+  },
+  {
+   "id": "drugs_2",
+   "name": "Loose Leaves",
+   "description": "Brewed at a temperature of 420 degrees Fahrenheit.",
+   "category": "drugs"
+  },
+  {
+   "id": "drugs_3",
+   "name": "Vitamin E",
+   "description": "A popular confidence booster.",
+   "category": "drugs"
+  },
+  {
+   "id": "drugs_4",
+   "name": "Sugar",
+   "description": "Makes criminal life a little sweeter.",
+   "category": "drugs"
+  },
+  {
+   "id": "drugs_5",
+   "name": "Chewing Gum",
+   "description": "Sharpens your mind.",
+   "category": "drugs"
+  },
+  {
+   "id": "drugs_6",
+   "name": "Candy",
+   "description": "Candy for those who really want to go breaking bad.",
+   "category": "drugs"
+  },
+  {
+   "id": "drugs_bricket_1",
+   "name": "Brick",
+   "description": "Looks like a construction block, but you won't be able to build a house with it. It will, however, blow the roof of your mind off.",
+   "category": "drugs_bricket"
+  },
+  {
+   "id": "earrings_1",
+   "name": "GUDDI Earrings",
+   "description": "Vintage gold. They look like something your grandmother would leave you as an inheritance. Weigh quite a bit too.",
+   "category": "earrings"
+  },
+  {
+   "id": "earrings_2",
+   "name": "AMINA Earrings",
+   "description": "These stones are worth more than my life. Let's hope I'll make it to the fence alive.",
+   "category": "earrings"
+  },
+  {
+   "id": "earrings_3",
+   "name": "SUGI Earrings",
+   "description": "Sharp angles and geometry. Fashionable, and most importantly, the gold is of good quality.",
+   "category": "earrings"
+  },
+  {
+   "id": "earrings_4",
+   "name": "MAFFI Earrings",
+   "description": "Exquisite craftsmanship. The design makes them expensive to buy at the store, but I will have to sell them by scrap weight. What a shame.",
+   "category": "earrings"
+  },
+  {
+   "id": "earrings_5",
+   "name": "CHIPARDI Earrings",
+   "description": "Look like hairpins, but they're, in fact, platinum. The white stones are cold to the touch.",
+   "category": "earrings"
+  },
+  {
+   "id": "earrings_6",
+   "name": "MEKASSI Earrings",
+   "description": "Two white sparks at the tips. Not crown jewels, but worth a pretty penny.",
+   "category": "earrings"
+  },
+  {
+   "id": "egg_faberge_1",
+   "name": "BIG EGG #53",
+   "description": "A legendary and one-of-a-kind jeweled masterpiece!",
+   "category": "egg_faberge"
+  },
+  {
+   "id": "electronics_box_1",
+   "name": "Electronics",
+   "description": "Just a bundle of wires and circuitry. I could scrap it for copper when I'm in a real pinch.",
+   "category": "electronics_box"
+  },
+  {
+   "id": "equip_carbine_1",
+   "name": "Carabiner Set",
+   "description": "Made of cheap aluminum. I wouldn't go climbing with these for sure. Might make an okay keychain, though.",
+   "category": "equip_carbine"
+  },
+  {
+   "id": "equip_carbine_2",
+   "name": "Steel Carabiner",
+   "description": "Heavy and worn. Not worth much, but always in demand.",
+   "category": "equip_carbine"
+  },
+  {
+   "id": "equip_carbine_3",
+   "name": "Reinforced Carabiner",
+   "description": "Secure hold, great price. Sells faster than the gate snaps shut.",
+   "category": "equip_carbine"
+  },
+  {
+   "id": "equip_carbine_4",
+   "name": "Tactical Carabiner",
+   "description": "Military standard. Can withstand a tank's weight. Gear fences would pay insane money for this.",
+   "category": "equip_carbine"
+  },
+  {
+   "id": "equipment_1",
+   "name": "Laser Rangefinder",
+   "description": "Measures distance with a laser. I won't even bother figuring out how to use it and just sell it.",
+   "category": "equipment"
+  },
+  {
+   "id": "equipment_10",
+   "name": "Premium Multitool",
+   "description": "Perfect build. Too expensive for dirty work, but can be sold at an excellent price.",
+   "category": "equipment"
+  },
+  {
+   "id": "equipment_11",
+   "name": "Collectible Multitool",
+   "description": "A custom piece. If I break one part, I'll lose a fortune. Needs to be sold to a connoisseur, and fast.",
+   "category": "equipment"
+  },
+  {
+   "id": "equipment_12",
+   "name": "Portable EW System",
+   "description": "I don't want to know what this thing is capable of. The main thing is that it costs an arm and a leg.",
+   "category": "equipment"
+  },
+  {
+   "id": "equipment_2",
+   "name": "Binoculars",
+   "description": "Optics for seeing far away. But I rely on my own eyesight and intuition.",
+   "category": "equipment"
+  },
+  {
+   "id": "equipment_3",
+   "name": "Thermal Imager",
+   "description": "Allows you to see heat through walls. Worth the money, but too complex for me to handle.",
+   "category": "equipment"
+  },
+  {
+   "id": "equipment_4",
+   "name": "Field Ration",
+   "description": "Food wrapped in plastic. Tastes like cardboard but doesn't spoil for years.",
+   "category": "equipment"
+  },
+  {
+   "id": "equipment_5",
+   "name": "Powerful Flashlight",
+   "description": "Has a heavy metal body. Too bad the batteries are dead.",
+   "category": "equipment"
+  },
+  {
+   "id": "equipment_6",
+   "name": "K9 Body Armor",
+   "description": "Armor for man's best friend. Even dogs need protection in Looty Bay.",
+   "category": "equipment"
+  },
+  {
+   "id": "equipment_7",
+   "name": "Modern Tactical Binoculars",
+   "description": "Elite tactical optics. Useless in combat, but fences will gladly transform this into cash.",
+   "category": "equipment"
+  },
+  {
+   "id": "equipment_8",
+   "name": "Tactical Binoculars",
+   "description": "Solid lenses. My future isn't bright enough to warrant these, but mercenaries consistently pay good money for them.",
+   "category": "equipment"
+  },
+  {
+   "id": "equipment_9",
+   "name": "Tactical Multitool",
+   "description": "Reliable steel. I've got enough tools already, but some extra cash wouldn't hurt. Sell it.",
+   "category": "equipment"
+  },
+  {
+   "id": "evict_plot_1",
+   "name": "Eviction Right",
+   "description": "Evicts the player from the plot and dispossesses them of their assets on it. You can keep a portion of the assets for yourself after eviction.\\n\\nThe title is applied to the Plot Plan. To evict a player, you must hack all security systems at the their base.",
+   "category": "evict_plot"
+  },
+  {
+   "id": "fan_1",
+   "name": "Fan",
+   "description": "A device for air circulation in a room. Can be placed on a Grow Table.",
+   "category": "fan"
+  },
+  {
+   "id": "fan_2",
+   "name": "Fan",
+   "description": "A device for air circulation in a room. Can be placed on a Grow Table.",
+   "category": "fan"
+  },
+  {
+   "id": "fan_3",
+   "name": "Fan",
+   "description": "A device for air circulation in a room. Can be placed on a Grow Table.",
+   "category": "fan"
+  },
+  {
+   "id": "first_aid_cabinet_1",
+   "name": "First Aid Cabinet",
+   "description": "A wall-mounted first aid cabinet that allows you to heal and respawn next to it.",
+   "category": "first_aid_cabinet"
+  },
+  {
+   "id": "flash_grenade_1",
+   "name": "Flash Grenade",
+   "description": "A grenade that temporarily blinds enemies.",
+   "category": "flash_grenade"
+  },
+  {
+   "id": "fluffy_cuffs_1",
+   "name": "Fluffy Handcuffs",
+   "description": "A bedroom toy. The fur is soft, the metal is sturdy. Don't ask me where I got these.",
+   "category": "fluffy_cuffs"
+  },
+  {
+   "id": "frag_grenade_1",
+   "name": "Frag Grenade",
+   "description": "A grenade that deals significant damage within its blast radius.",
+   "category": "frag_grenade"
+  },
+  {
+   "id": "garbage_1",
+   "name": "Trash",
+   "description": "Just some junk. Takes up space in my pocket but isn't worth any money.",
+   "category": "garbage"
+  },
+  {
+   "id": "garbage_2",
+   "name": "Broken Camera",
+   "description": "A camera that's no longer usable, nothing of value.",
+   "category": "garbage"
+  },
+  {
+   "id": "garbage_3",
+   "name": "Broken Laptop",
+   "description": "The screen is cracked. If the hard drive is dead too, then it's just a paperweight.",
+   "category": "garbage"
+  },
+  {
+   "id": "garbage_4",
+   "name": "Broken Toaster",
+   "description": "Something's rattling inside. It doesn't toast bread and is basically worthless. Scrap metal.",
+   "category": "garbage"
+  },
+  {
+   "id": "gas_grenade_1",
+   "name": "Gas Grenade",
+   "description": "A grenade that creates a cloud of poisonous gas.",
+   "category": "gas_grenade"
+  },
+  {
+   "id": "gemstone_1",
+   "name": "Diamond in Case",
+   "description": "When I look at it, I don't see the refraction of light, but my comfortable life on a tropical island.",
+   "category": "gemstone"
+  },
+  {
+   "id": "gemstone_2",
+   "name": "Topaz in Case",
+   "description": "Icy blue. Not as expensive as a diamond, but costs enough to last a lifetime.",
+   "category": "gemstone"
+  },
+  {
+   "id": "gemstone_3",
+   "name": "Ruby in Case",
+   "description": "A blood-red stone. Looks sinister, but the price is nice.",
+   "category": "gemstone"
+  },
+  {
+   "id": "gemstone_4",
+   "name": "Emerald in Case",
+   "description": "Green like dollars. My favorite color.",
+   "category": "gemstone"
+  },
+  {
+   "id": "gemstone_5",
+   "name": "Amethyst in Case",
+   "description": "A purple stone. I could use it, but I'd rather sell it.",
+   "category": "gemstone"
+  },
+  {
+   "id": "glass_cutter_1",
+   "name": "Glass Cutter",
+   "description": "Makes a clean cut on glass of any strength. Enables you to steal the exhibit in the Art Gallery.",
+   "category": "glass_cutter"
+  },
+  {
+   "id": "gold_bar_1",
+   "name": "Gold Bar",
+   "description": "The measurement standard for weight and greed. Heavy, yellow, beautiful. Can be bartered.",
+   "category": "gold_bar"
+  },
+  {
+   "id": "graphics_card_1",
+   "name": "HD X900 Graphics Card",
+   "description": "Buzzes like a helicopter and costs an arm and a leg. Crypto miners will jump at it like rabid dogs.",
+   "category": "graphics_card"
+  },
+  {
+   "id": "graphics_card_2",
+   "name": "RG 7700 Graphics Card",
+   "description": "Looks like a starship part. A gamer's dream, stolen by me.",
+   "category": "graphics_card"
+  },
+  {
+   "id": "grenade_launcher_shell_1",
+   "name": "Grenade Launcher Shell",
+   "description": "A highly destructive grenade launcher shell.",
+   "category": "grenade_launcher_shell"
+  },
+  {
+   "id": "gun_grease_1",
+   "name": "Gun Grease",
+   "description": "Keep the barrel well-oiled, or it'll jam at the worst possible moment. That's the law of the streets.",
+   "category": "gun_grease"
+  },
+  {
+   "id": "gun_grease_2",
+   "name": "Professional Gun Grease",
+   "description": "My gun can do without it, and a sealed can is easily turned into cash.",
+   "category": "gun_grease"
+  },
+  {
+   "id": "gun_grease_3",
+   "name": "Synthetic Gun Grease",
+   "description": "Top-grade composition. It'd be a crying shame to waste on my own gun. Better sell it to some artisan for a hefty sum.",
+   "category": "gun_grease"
+  },
+  {
+   "id": "gunpowder_1",
+   "name": "Basic Gunpowder Kit",
+   "description": "Gets damp if you look at it wrong and fouls the barrel. Cheap gunpowder for those who couldn't care less if their gun misfires or not.",
+   "category": "gunpowder"
+  },
+  {
+   "id": "gunpowder_2",
+   "name": "Standard Gunpowder Kit",
+   "description": "Makes for a smooth shot with no surprises. Gunsmiths always pay well for it.",
+   "category": "gunpowder"
+  },
+  {
+   "id": "gunpowder_3",
+   "name": "Refined Gunpowder Kit",
+   "description": "A chemical wonder in its purest form. Better sell it for a huge score before it gets me into trouble.",
+   "category": "gunpowder"
+  },
+  {
+   "id": "hairdryer_1",
+   "name": "SuperDryer Hairdryer",
+   "description": "It takes talent to sell hot air for such a pile of cash.",
+   "category": "hairdryer"
+  },
+  {
+   "id": "harris500_m1",
+   "name": "Harris 500 Mk1",
+   "description": "A reliable, classic shotgun.",
+   "category": "harris500"
+  },
+  {
+   "id": "harris500_m2",
+   "name": "Harris 500 Mk2",
+   "description": "",
+   "category": "harris500"
+  },
+  {
+   "id": "harris500_m3",
+   "name": "Harris 500 Mk3",
+   "description": "",
+   "category": "harris500"
+  },
+  {
+   "id": "headphones_1",
+   "name": "AIRHEADS Headphones",
+   "description": "Earbuds from a popular brand. The sound isn't great, but the logo is visible from a distance.",
+   "category": "headphones"
+  },
+  {
+   "id": "headphones_2",
+   "name": "MS MIC Headphones",
+   "description": "A microphone, LED, a cheap plastic body. Some people like it.",
+   "category": "headphones"
+  },
+  {
+   "id": "headphones_3",
+   "name": "DS MAX Headphones",
+   "description": "A huge headset. Cancels the noise of the police siren. Looks expensive.",
+   "category": "headphones"
+  },
+  {
+   "id": "headphones_4",
+   "name": "OMEGA Headphones",
+   "description": "They fit so comfortably, I don't even want to take them off and sell them... but I have to.",
+   "category": "headphones"
+  },
+  {
+   "id": "headphones_5",
+   "name": "Beat Head Headphones",
+   "description": "A premium class device. The leather is softer than our officer’s temper.",
+   "category": "headphones"
+  },
+  {
+   "id": "helicopter_garage_1",
+   "name": "Helipad",
+   "description": "A helicopter landing platform.",
+   "category": "helicopter_garage"
+  },
+  {
+   "id": "home_1",
+   "name": "Trailer",
+   "description": "A basic trailer for temporary accommodation.",
+   "category": "home"
+  },
+  {
+   "id": "home_2",
+   "name": "Small House",
+   "description": "A regular modest house with basic protection.",
+   "category": "home"
+  },
+  {
+   "id": "home_3",
+   "name": "Mansion",
+   "description": "A spacious luxury mansion with a high level of security.",
+   "category": "home"
+  },
+  {
+   "id": "idcard_key_1",
+   "name": "ID Card",
+   "description": "",
+   "category": "idcard_key"
+  },
+  {
+   "id": "infinite_reward_1",
+   "name": "Infinite Reward",
+   "description": "Contains a random inventory reward. Each purchase grants a random item from a hidden pool.",
+   "category": "infinite_reward"
+  },
+  {
+   "id": "injector_1",
+   "name": "Injector",
+   "description": "A combination drug for quick health recovery.",
+   "category": "injector"
+  },
+  {
+   "id": "item_cargo_production_workbench_1",
+   "name": "Chemical Reactor",
+   "description": "An industrial reactor for synthesizing reagents into a concentrated liquid for subsequent crystallization.",
+   "category": "item_cargo_production_workbench"
+  },
+  {
+   "id": "item_cargo_production_workbench_2",
+   "name": "Chemical Reactor",
+   "description": "An industrial reactor for synthesizing reagents into a concentrated liquid for subsequent crystallization. Allows you to produce even more, even faster.",
+   "category": "item_cargo_production_workbench"
+  },
+  {
+   "id": "item_cargo_production_workbench_3",
+   "name": "Chemical Reactor",
+   "description": "An industrial reactor for synthesizing reagents into a concentrated liquid for subsequent crystallization. Provides maximum production speed and volume.",
+   "category": "item_cargo_production_workbench"
+  },
+  {
+   "id": "item_cargo_production_workbench_upgrade_converter_1",
+   "name": "Chemical Converter",
+   "description": "A chemical converter for the Chemical Reactor. Greatly increases the chance of getting higher quality crystals.",
+   "category": "item_cargo_production_workbench_upgrade_converter"
+  },
+  {
+   "id": "item_cargo_production_workbench_upgrade_engine_1",
+   "name": "Industrial Engine",
+   "description": "An industrial engine for a Chemical Reactor. Slightly increases the chance of getting higher quality crystals.",
+   "category": "item_cargo_production_workbench_upgrade_engine"
+  },
+  {
+   "id": "item_cargo_production_workbench_upgrade_thermometer_1",
+   "name": "Industrial Thermometer",
+   "description": "A high-precision sensor for the Chemical Reactor. Significantly increases the chance of getting higher quality crystals.",
+   "category": "item_cargo_production_workbench_upgrade_thermometer"
+  },
+  {
+   "id": "jewelry_pouch_1",
+   "name": "Costume Jewelry",
+   "description": "Shiny glass bits. Seem like the real deal at first glance, but turn out to be a cheap imitation if you look closer.",
+   "category": "jewelry_pouch"
+  },
+  {
+   "id": "journal_1",
+   "name": "VERSIA Magazine",
+   "description": "A glossy fashion magazine. I could flip through to find out what the rich are wearing.",
+   "category": "journal"
+  },
+  {
+   "id": "journal_2",
+   "name": "AURORA MODE Magazine",
+   "description": "Everything is glittery and shiny. A magazine for magpies with credit cards.",
+   "category": "journal"
+  },
+  {
+   "id": "journal_3",
+   "name": "MONOLITH Magazine",
+   "description": "They say black clothes are stylish. For me, black clothes are a work uniform.",
+   "category": "journal"
+  },
+  {
+   "id": "journal_4",
+   "name": "VELVET RIOT Magazine",
+   "description": "A billionaire's widow on the cover. Or a murderer. In our world, that's often the same thing.",
+   "category": "journal"
+  },
+  {
+   "id": "journal_5",
+   "name": "OPALINE Magazine",
+   "description": "Collectors buy this rare issue just to leave it on the table and make their guests turn green. Easy money.",
+   "category": "journal"
+  },
+  {
+   "id": "jp7_m1",
+   "name": "JP-7 Mk1",
+   "description": "A legendary submachine gun.",
+   "category": "jp7"
+  },
+  {
+   "id": "jp7_m2",
+   "name": "JP-7 Mk2",
+   "description": "",
+   "category": "jp7"
+  },
+  {
+   "id": "jp7_m3",
+   "name": "JP-7 Mk3",
+   "description": "",
+   "category": "jp7"
+  },
+  {
+   "id": "kl545_m1",
+   "name": "KL-545 Mk1",
+   "description": "A reliable assault rifle.",
+   "category": "kl545"
+  },
+  {
+   "id": "kl545_m2",
+   "name": "KL-545 Mk2",
+   "description": "",
+   "category": "kl545"
+  },
+  {
+   "id": "kl545_m3",
+   "name": "KL-545 Mk3",
+   "description": "",
+   "category": "kl545"
+  },
+  {
+   "id": "lab_crystal_1",
+   "name": "Crystalline Powder",
+   "description": "Small shards of a dense crystalline material obtained by mechanical crushing.",
+   "category": "lab_crystal"
+  },
+  {
+   "id": "lab_crystal_2",
+   "name": "Crystalline Powder",
+   "description": "Small shards of a dense crystalline material obtained by mechanical crushing.",
+   "category": "lab_crystal"
+  },
+  {
+   "id": "lab_crystal_3",
+   "name": "Crystalline Powder",
+   "description": "Small shards of a dense crystalline material obtained by mechanical crushing.",
+   "category": "lab_crystal"
+  },
+  {
+   "id": "lab_quality_1",
+   "name": "Reactor Engine",
+   "description": "A key module that ensures stable reactor operation and process precision. Improves the quality of produced cargo by optimizing energy flows.",
+   "category": "lab_quality"
+  },
+  {
+   "id": "lab_quality_2",
+   "name": "Industrial Thermometer",
+   "description": "A high-precision device for temperature control during production. Helps maintain optimal conditions for a higher-quality product.",
+   "category": "lab_quality"
+  },
+  {
+   "id": "lab_quality_3",
+   "name": "Chemical Converter",
+   "description": "A device for processing raw materials on a molecular level. Provides a cleaner and more stable product.",
+   "category": "lab_quality"
+  },
+  {
+   "id": "lab_slot_1",
+   "name": "Laboratory Scales",
+   "description": "Ensures precise dosage of raw materials and prepares crystals for further crushing and packaging. Installed on a Lab Bench.",
+   "category": "lab_slot"
+  },
+  {
+   "id": "lab_speed_1",
+   "name": "Improved Evaporator",
+   "description": "Accelerates substance processing and optimizes cooling, increasing overall system performance. Installed in an Industrial Freezer.",
+   "category": "lab_speed"
+  },
+  {
+   "id": "lab_speed_2",
+   "name": "Quality Refrigerant",
+   "description": "A substance with high thermal conductivity. Accelerates cooling and helps maintain ultra-low temperatures. Installed in an Industrial Freezer.",
+   "category": "lab_speed"
+  },
+  {
+   "id": "laptop_1",
+   "name": "AIR-P Laptop",
+   "description": "Thin and lightweight. The most popular laptop in coffee shops. Will be easy to sell.",
+   "category": "laptop"
+  },
+  {
+   "id": "laptop_2",
+   "name": "UTAB Laptop",
+   "description": "A tablet that desperately wants to be a laptop. A fragile toy for office clerks.",
+   "category": "laptop"
+  },
+  {
+   "id": "laptop_3",
+   "name": "HUBRID Laptop",
+   "description": "Can't tell whether it's a tablet or a laptop. A weird hybrid, but the screen looks nice.",
+   "category": "laptop"
+  },
+  {
+   "id": "laptop_4",
+   "name": "PD STATION Laptop",
+   "description": "Heavy, armored, encrypted. Can be sold, but not hacked.",
+   "category": "laptop"
+  },
+  {
+   "id": "laptop_5",
+   "name": "MSR PRO Laptop",
+   "description": "Glows like a Christmas tree. Powerful, heavy, expensive.",
+   "category": "laptop"
+  },
+  {
+   "id": "laptop_6",
+   "name": "SUS VILO Laptop",
+   "description": "Has a stylish case. Looks powerful and fast. Hope the data can be erased quickly too.",
+   "category": "laptop"
+  },
+  {
+   "id": "lbr44_m1",
+   "name": "LBR-44 Mk1",
+   "description": "A powerful six-shot revolver.",
+   "category": "lbr44"
+  },
+  {
+   "id": "lighter_1",
+   "name": "Snap-Snap Lighter",
+   "description": "Just a lighter. There's one like this in every pocket.",
+   "category": "lighter"
+  },
+  {
+   "id": "lighter_2",
+   "name": "Lerrou Lighter",
+   "description": "The case is nice, but the fence would know it's a cheapo.",
+   "category": "lighter"
+  },
+  {
+   "id": "lighter_3",
+   "name": "RedOlive Lighter",
+   "description": "Red and flashy. Losing it is easy, but finding a new owner for it is a piece of cake too.",
+   "category": "lighter"
+  },
+  {
+   "id": "lighter_4",
+   "name": "Clipper Lighter",
+   "description": "A classic with an imprint. I could use it as currency if I wanted to.",
+   "category": "lighter"
+  },
+  {
+   "id": "lighter_5",
+   "name": "SkyDragon Lighter",
+   "description": "A fire-breathing dragon. Tacky, but rich kids love stuff like this.",
+   "category": "lighter"
+  },
+  {
+   "id": "location_alarm_1",
+   "name": "Alarm System",
+   "description": "Can be placed in the structure's Security System slot and notifies all players in the location when breaching begins.",
+   "category": "location_alarm"
+  },
+  {
+   "id": "lockpick_1",
+   "name": "Lockpick",
+   "description": "Allows you to unlock doors and containers without setting off the alarm, as well as unlock someone else's trunk.",
+   "category": "lockpick"
+  },
+  {
+   "id": "m249_m2",
+   "name": "LM 249 Mk2",
+   "description": "A light assault machine gun with high firepower.",
+   "category": "m249"
+  },
+  {
+   "id": "mc10_m1",
+   "name": "MC-10 Mk1",
+   "description": "A close-range submachine gun.",
+   "category": "mc10"
+  },
+  {
+   "id": "mc10_m2",
+   "name": "MC-10 Mk2",
+   "description": "",
+   "category": "mc10"
+  },
+  {
+   "id": "mc10_m3",
+   "name": "MC-10 Mk3",
+   "description": "",
+   "category": "mc10"
+  },
+  {
+   "id": "meth_lab_1",
+   "name": "Chemical Laboratory",
+   "description": "A garage reequipped for synthesizing chemical substances. Suitable for processing reagent canisters.",
+   "category": "meth_lab"
+  },
+  {
+   "id": "mini_drill_1",
+   "name": "Mini Drill",
+   "description": "Compact and precise. Quickly cracks safe locks.",
+   "category": "mini_drill"
+  },
+  {
+   "id": "money_workbench_speedup_1",
+   "name": "Banknote Counter",
+   "description": "A banknote counting machine. Can be placed on the Laundering Desk.",
+   "category": "money_workbench_speedup"
+  },
+  {
+   "id": "mp_ammo_1",
+   "name": "SMG Ammo",
+   "description": "High-velocity ammo.",
+   "category": "mp_ammo"
+  },
+  {
+   "id": "narco_farm_1",
+   "name": "Grow Room",
+   "description": "A small farm hidden from prying eyes.",
+   "category": "narco_farm"
+  },
+  {
+   "id": "necklace_1",
+   "name": "ALON GIA Necklace",
+   "description": "A silver thread with pearls on it. Fragile. The pearls scratch easily, so handle with care.",
+   "category": "necklace"
+  },
+  {
+   "id": "necklace_2",
+   "name": "GUDDI Necklace",
+   "description": "Has a Greek ornament on it. Heavy. Looks like a museum piece. Hope it's not costume jewelry.",
+   "category": "necklace"
+  },
+  {
+   "id": "necklace_3",
+   "name": "MAFFI Necklace",
+   "description": "A niche item, but it will quickly find its buyer.",
+   "category": "necklace"
+  },
+  {
+   "id": "necklace_4",
+   "name": "REFIER Necklace",
+   "description": "The stones are actually very small, but if you don't look too closely, it will pass for a treasure.",
+   "category": "necklace"
+  },
+  {
+   "id": "necklace_5",
+   "name": "CHIPARDI Necklace",
+   "description": "A blue noose. It has so many sapphires it will weigh down your neck.",
+   "category": "necklace"
+  },
+  {
+   "id": "necklace_6",
+   "name": "PENARAI Necklace",
+   "description": "The diamonds are dazzling. I could buy half the city with a necklace like this.",
+   "category": "necklace"
+  },
+  {
+   "id": "ordr12_m1",
+   "name": "ORDR-12 Mk1",
+   "description": "A rapid-fire shotgun.",
+   "category": "ordr12"
+  },
+  {
+   "id": "ordr12_m2",
+   "name": "ORDR-12 Mk2",
+   "description": "",
+   "category": "ordr12"
+  },
+  {
+   "id": "ordr12_m3",
+   "name": "ORDR-12 Mk3",
+   "description": "",
+   "category": "ordr12"
+  },
+  {
+   "id": "painkiller_1",
+   "name": "Painkillers",
+   "description": "A strong medication with an immediate effect.",
+   "category": "painkiller"
+  },
+  {
+   "id": "pdw90_m1",
+   "name": "PDW90 Mk1",
+   "description": "An accurate rapid-fire submachine gun.",
+   "category": "pdw90"
+  },
+  {
+   "id": "pdw90_m2",
+   "name": "PDW90 Mk2",
+   "description": "",
+   "category": "pdw90"
+  },
+  {
+   "id": "pdw90_m3",
+   "name": "PDW90 Mk3",
+   "description": "",
+   "category": "pdw90"
+  },
+  {
+   "id": "perfume_1",
+   "name": "INFINITY Perfume",
+   "description": "The smell of money and parties. Awfully long-lasting. I'll suffocate if it breaks in my bag.",
+   "category": "perfume"
+  },
+  {
+   "id": "perfume_2",
+   "name": "FLERS Perfume",
+   "description": "Has a very strong scent. The trail is so long-lasting you could track down the owner from a mile away.",
+   "category": "perfume"
+  },
+  {
+   "id": "perfume_3",
+   "name": "TRIO Perfume",
+   "description": "A classic fragrance. This is what the bankers I usually rob smell like.",
+   "category": "perfume"
+  },
+  {
+   "id": "perfume_4",
+   "name": "LACROCAS Perfume",
+   "description": "Flowery water for people with delicate sensibilities. It's expensive, and the bottle is heavy.",
+   "category": "perfume"
+  },
+  {
+   "id": "perfume_5",
+   "name": "DUCHEE Perfume",
+   "description": "An elegant bottle. Contains alcohol and aromatic compounds on the inside and an aura of luxury on the outside.",
+   "category": "perfume"
+  },
+  {
+   "id": "personal_alarm_1",
+   "name": "Alarm System",
+   "description": "Can be placed in the structure's Security System slot and notifies the owner when breaching begins.",
+   "category": "personal_alarm"
+  },
+  {
+   "id": "pharma_pack_1",
+   "name": "Medications",
+   "description": "Just some ordinary medications.",
+   "category": "pharma_pack"
+  },
+  {
+   "id": "pharma_tools_1",
+   "name": "Thermometer",
+   "description": "They used to put mercury in these.",
+   "category": "pharma_tools"
+  },
+  {
+   "id": "pharma_tools_2",
+   "name": "Microscope",
+   "description": "Helps to tell borax from a top-grade product.",
+   "category": "pharma_tools"
+  },
+  {
+   "id": "pharma_tools_3",
+   "name": "Glucometer",
+   "description": "Prick your finger and check your blood sugar. Simple as.",
+   "category": "pharma_tools"
+  },
+  {
+   "id": "pharma_tools_4",
+   "name": "Blood Pressure Monitor",
+   "description": "Painfully squeezes the arm. Reminds me of how I got cuffed by the cops last month.",
+   "category": "pharma_tools"
+  },
+  {
+   "id": "pharma_tools_5",
+   "name": "Dental Loupes",
+   "description": "Optics for dentists. Or for watching store security.",
+   "category": "pharma_tools"
+  },
+  {
+   "id": "pharma_tools_6",
+   "name": "Ophthalmoscope",
+   "description": "Some kind of medical device. It probably isn't cheap if it looks so professional.",
+   "category": "pharma_tools"
+  },
+  {
+   "id": "phone_1",
+   "name": "G-FLOW Smartphone",
+   "description": "A trendy brick phone for so-called creatives. The camera's good, but the battery's a piece of junk.",
+   "category": "phone"
+  },
+  {
+   "id": "phone_2",
+   "name": "D-MAX Smartphone",
+   "description": "Every other person has a phone like this. A stolen one would be dirt cheap.",
+   "category": "phone"
+  },
+  {
+   "id": "phone_3",
+   "name": "P-Verse Smartphone",
+   "description": "A real workhorse. The battery holds a charge for so long, it'll probably wait for me to get out of jail.",
+   "category": "phone"
+  },
+  {
+   "id": "phone_4",
+   "name": "Flip Ring Smartphone",
+   "description": "Bends in half. Gimmicky technology for the sake of flexing. The screen will crack if you look at it wrong.",
+   "category": "phone"
+  },
+  {
+   "id": "phone_5",
+   "name": "Tuver Phone",
+   "description": "A fusion of high-quality metal and ambition. A phone for those who only receive calls and don't make them themselves.",
+   "category": "phone"
+  },
+  {
+   "id": "picture_tube_1",
+   "name": "Painting",
+   "description": "I know nothing about art, but the signature in the corner makes these daubs worth something.",
+   "category": "picture_tube"
+  },
+  {
+   "id": "picture_tube_3",
+   "name": "picture_tube_3",
+   "description": "",
+   "category": "picture_tube"
+  },
+  {
+   "id": "pistol_ammo_1",
+   "name": "Pistol Ammo",
+   "description": "Small-caliber ammo.",
+   "category": "pistol_ammo"
+  },
+  {
+   "id": "plot_sale_1",
+   "name": "Land Plot Title",
+   "description": "Allows you to rent a land plot in a settlement of a level 1 district and grants access to new items.\n\nYou can only rent a plot in a settlement that has an owner.",
+   "category": "plot_sale"
+  },
+  {
+   "id": "plot_sale_2",
+   "name": "Land Plot Title",
+   "description": "Allows you to rent a land plot in a settlement of a level 2 district and grants access to new items.\n\nYou can only rent a plot in a settlement that has an owner.",
+   "category": "plot_sale"
+  },
+  {
+   "id": "plot_sale_3",
+   "name": "Land Plot Title",
+   "description": "Allows you to rent a land plot in a settlement of a level 3 district and grants access to new items.\n\nYou can only rent a plot in a settlement that has an owner.",
+   "category": "plot_sale"
+  },
+  {
+   "id": "poker_cards_1",
+   "name": "Poker Powerplay Deck",
+   "description": "Slick cards. Perfect for dealing yourself an ace from your sleeve.",
+   "category": "poker_cards"
+  },
+  {
+   "id": "poker_cards_2",
+   "name": "Mystic Card Chronicles Deck",
+   "description": "The card back serves as a distraction. While someone is busy examining the patterns, you're picking their pockets.",
+   "category": "poker_cards"
+  },
+  {
+   "id": "poker_cards_3",
+   "name": "Ace's Dominion Deck",
+   "description": "Worn cards. They were played with in every basement in the city. Probably marked.",
+   "category": "poker_cards"
+  },
+  {
+   "id": "poker_cards_4",
+   "name": "Bad Habit Deck",
+   "description": "A loser's deck. Better keep your hand on your holster if you see it on the table.",
+   "category": "poker_cards"
+  },
+  {
+   "id": "poker_cards_5",
+   "name": "Joker's Choice Deck",
+   "description": "A collector's dream. If sealed, it's worth more than the pot in a high rollers' game.",
+   "category": "poker_cards"
+  },
+  {
+   "id": "poker_chips_1",
+   "name": "Chips",
+   "description": "Can be cashed out at Lenny's Motel.",
+   "category": "poker_chips"
+  },
+  {
+   "id": "police_evidence_1",
+   "name": "Evidence",
+   "description": "Can be bartered for an ID card that opens the Police Station's armory.",
+   "category": "police_evidence"
+  },
+  {
+   "id": "police_radio_1",
+   "name": "Police Radio",
+   "description": "Shows the location of the nearest patrols on the map and the Looty Bay encounter feed.",
+   "category": "police_radio"
+  },
+  {
+   "id": "rc556_m1",
+   "name": "RC 5.56 Mk1",
+   "description": "A classic assault rifle.",
+   "category": "rc556"
+  },
+  {
+   "id": "rc556_m2",
+   "name": "RC 5.56 Mk2",
+   "description": "",
+   "category": "rc556"
+  },
+  {
+   "id": "rc556_m3",
+   "name": "RC 5.56 Mk3",
+   "description": "",
+   "category": "rc556"
+  },
+  {
+   "id": "rifle_ammo_1",
+   "name": "Assault Rifle Ammo",
+   "description": "Medium-caliber ammo.",
+   "category": "rifle_ammo"
+  },
+  {
+   "id": "ring_1",
+   "name": "ALON GIA Ring",
+   "description": "A simple silver ring with a green stone. Subtle yet easily turned into cash.",
+   "category": "ring"
+  },
+  {
+   "id": "ring_2",
+   "name": "AMINA Ring",
+   "description": "A boring ring. It's the kind you usually take off during a divorce proceeding or a robbery.",
+   "category": "ring"
+  },
+  {
+   "id": "ring_3",
+   "name": "GUDDI Ring",
+   "description": "A massive ring. Could knock someone's teeth out with it. The stone looks expensive.",
+   "category": "ring"
+  },
+  {
+   "id": "ring_4",
+   "name": "SUGI Ring",
+   "description": "A chain for your finger. Looks strange, but it's golden and weighs quite a bit.",
+   "category": "ring"
+  },
+  {
+   "id": "ring_5",
+   "name": "MAFFI Ring",
+   "description": "An animalistic grin made of gold. For those who want to appear dangerous.",
+   "category": "ring"
+  },
+  {
+   "id": "ring_6",
+   "name": "PRIDE Ring",
+   "description": "The stone shimmers with a pink hue like expensive champagne. It costs so much that I'm afraid to hold it in my hands.",
+   "category": "ring"
+  },
+  {
+   "id": "ring_7",
+   "name": "WISH Ring",
+   "description": "You don't see a ring like this every day. It's hard to even imagine how much people will pay for it.",
+   "category": "ring"
+  },
+  {
+   "id": "room_key_1",
+   "name": "Room Key",
+   "description": "Opens the locked room in the Gun Shop in Sunny Beach.",
+   "category": "room_key"
+  },
+  {
+   "id": "safe_key_1",
+   "name": "Safe Key",
+   "description": "Opens the safe in the Seasons Hotel in Sunny Beach.",
+   "category": "safe_key"
+  },
+  {
+   "id": "settlement_sale_1",
+   "name": "Settlement Title",
+   "description": "Allows you to purchase a settlement in a level 1 district.\n\nThe owner of a settlement can obtain a land plot there free of charge, rent out plots to other players, and collect taxes on their financial transactions.",
+   "category": "settlement_sale"
+  },
+  {
+   "id": "shelving_1",
+   "name": "Small Rack",
+   "description": "A small shelving unit for cargo storage.",
+   "category": "shelving"
+  },
+  {
+   "id": "shelving_2",
+   "name": "Medium Rack",
+   "description": "A medium shelving unit for cargo storage.",
+   "category": "shelving"
+  },
+  {
+   "id": "shelving_3",
+   "name": "Large Rack",
+   "description": "A large shelving unit for cargo storage.",
+   "category": "shelving"
+  },
+  {
+   "id": "shelving_4",
+   "name": "Small Security Cabinet",
+   "description": "A small rack for storing cargo. A Master Key is required to unlock it.",
+   "category": "shelving"
+  },
+  {
+   "id": "shelving_5",
+   "name": "Medium Security Cabinet",
+   "description": "A medium rack for storing cargo. A Master Key is required to unlock it.",
+   "category": "shelving"
+  },
+  {
+   "id": "shelving_6",
+   "name": "Large Security Cabinet",
+   "description": "A large rack for storing cargo. A Master Key is required to unlock it.",
+   "category": "shelving"
+  },
+  {
+   "id": "shotgun_ammo_1",
+   "name": "Shotgun Ammo",
+   "description": "Shotgun shells.",
+   "category": "shotgun_ammo"
+  },
+  {
+   "id": "skill_cargo_exchange_workbench_0",
+   "name": "Contraband Workbench",
+   "description": "",
+   "category": "skill_cargo_exchange_workbench"
+  },
+  {
+   "id": "skill_cargo_open_workbench_0",
+   "name": "Cargo Workbench",
+   "description": "",
+   "category": "skill_cargo_open_workbench"
+  },
+  {
+   "id": "smoke_grenade_1",
+   "name": "Smoke Grenade",
+   "description": "A grenade that creates a smoke screen upon detonation.",
+   "category": "smoke_grenade"
+  },
+  {
+   "id": "srreaper_m1",
+   "name": "SR Reaper Mk1",
+   "description": "An exotic military-grade rifle.",
+   "category": "srreaper"
+  },
+  {
+   "id": "srreaper_m2",
+   "name": "SR Reaper Mk2",
+   "description": "",
+   "category": "srreaper"
+  },
+  {
+   "id": "srreaper_m3",
+   "name": "SR Reaper Mk3",
+   "description": "",
+   "category": "srreaper"
+  },
+  {
+   "id": "starh_m1",
+   "name": "STAR-H Mk1",
+   "description": "A powerful assault rifle.",
+   "category": "starh"
+  },
+  {
+   "id": "starh_m2",
+   "name": "STAR-H Mk2",
+   "description": "",
+   "category": "starh"
+  },
+  {
+   "id": "starh_m3",
+   "name": "STAR-H Mk3",
+   "description": "",
+   "category": "starh"
+  },
+  {
+   "id": "storage_1",
+   "name": "Small Safe",
+   "description": "A small safe for storing items. A Master Key is required to unlock it.",
+   "category": "storage"
+  },
+  {
+   "id": "storage_2",
+   "name": "Medium Safe",
+   "description": "A medium safe for storing items. A Master Key is required to unlock it.",
+   "category": "storage"
+  },
+  {
+   "id": "storage_3",
+   "name": "Large Safe",
+   "description": "A large safe for storing items. A Master Key is required to unlock it.",
+   "category": "storage"
+  },
+  {
+   "id": "storage_4",
+   "name": "Small Nightstand",
+   "description": "A small cabinet for storing items.",
+   "category": "storage"
+  },
+  {
+   "id": "storage_5",
+   "name": "Medium Nightstand",
+   "description": "A medium cabinet for storing items.",
+   "category": "storage"
+  },
+  {
+   "id": "storage_6",
+   "name": "Large Nightstand",
+   "description": "A large cabinet for storing items.",
+   "category": "storage"
+  },
+  {
+   "id": "storage_building_1",
+   "name": "Warehouse",
+   "description": "An outbuilding for accommodating a large number of additional storage items.",
+   "category": "storage_building"
+  },
+  {
+   "id": "storage_lockpick_1",
+   "name": "Master Key",
+   "description": "A key to access other players' protected storages.",
+   "category": "storage_lockpick"
+  },
+  {
+   "id": "table_cargo_production_workbench_1",
+   "name": "Chemical Reactor",
+   "description": "",
+   "category": "table_cargo_production_workbench"
+  },
+  {
+   "id": "table_cargo_production_workbench_2",
+   "name": "Chemical Reactor",
+   "description": "",
+   "category": "table_cargo_production_workbench"
+  },
+  {
+   "id": "table_cargo_production_workbench_3",
+   "name": "Chemical Reactor",
+   "description": "",
+   "category": "table_cargo_production_workbench"
+  },
+  {
+   "id": "tag12_m1",
+   "name": "TAG-12K Mk1",
+   "description": "",
+   "category": "tag12"
+  },
+  {
+   "id": "tattoo_set_0",
+   "name": "Trust No One",
+   "description": "",
+   "category": "tattoo_set"
+  },
+  {
+   "id": "tattoo_set_0_grade_1",
+   "name": "Path",
+   "description": "A mark that serves as an official declaration: you've cut yourself off from an honest life and chosen crime forever. Worn by convicts whose reputation forbids any display of weakness.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_10",
+   "name": "Trust",
+   "description": "Trust must be earned. This tattoo belongs to the wary and the cold-blooded. Having walked a long road, they know the true weight of words.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_11",
+   "name": "Heart",
+   "description": "Complete control over feelings and emotions. High professionalism. This ink is for those who are not afraid of pain.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_12",
+   "name": "Risk",
+   "description": "If there's no risk, there's no glory. Symbolizes a willingness to go all-in, even under the threat of death. Usually worn by criminals who have committed daring robberies or prison breaks.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_13",
+   "name": "Chance",
+   "description": "One life, one chance. A symbol of a criminal who no longer fears death and has irrevocably accepted their path. Worn by those who've chosen their ultimate path.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_14",
+   "name": "Defiance",
+   "description": "Victory against all odds. Living in defiance of circumstance. Worn by those who have been through hell and came out the other side with their prize.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_15",
+   "name": "Smile",
+   "description": "A threat behind a merry mask. A hint of cruelty and unpredictability. Reveals a beastly nature that does not forgive weakness.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_16",
+   "name": "Bandit",
+   "description": "A symbol of the bold heist, especially targeting financial institutions. It speaks of high stakes and even higher risks. Typically worn by those who have taken part in armed robberies, armored car heists, or bank raids.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_17",
+   "name": "Vine",
+   "description": "A life lived behind barbed wire. The mark of the system’s brutality and the limits it imposes. Belongs to those who crossed the threshold long ago and spent many years of their lives in a cell.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_18",
+   "name": "Death",
+   "description": "A total acceptance and understanding of death’s nature. Death is always close, there is no reason to fear her. Inked by those who do not cling to life and are ready to put it all on the line if the stakes are high enough.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_19",
+   "name": "Crown",
+   "description": "A symbol of belonging to the gang's leadership. Worn only by respected and influential criminals who handle serious business.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_2",
+   "name": "Fearlessness",
+   "description": "Represents physical strength, unyielding will, and commitment to see things through to the end. Signifies that the person wearing it stood strong in prison and didn't break. Tattooed on those who do not shy away from a fight.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_20",
+   "name": "O.G.",
+   "description": "Represents the \"old school\" prestige and marks of a criminal underworld veteran. It is the signature of high-status figures and career criminals, forged by years within the system.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_21",
+   "name": "Diamond",
+   "description": "Represents an unshakable strength of character. An inner backbone and integrity held before one’s own. Worn by those who never cracked, never snitched, those who endured interrogations and torture but remained loyal to the end.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_23",
+   "name": "Freedom",
+   "description": "Every prisoner’s dream. This ink can be a stroke of irony or a sincere drive to break free. Worn by those who refuse to accept their sentence and have not lost hope for liberation. Sometimes inked right before an escape.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_24",
+   "name": "Life Is A Game",
+   "description": "Life is one big bet. This ink is a reflection of the philosophy of risk and the roll of the dice. Worn by the high-rollers, the grifters, the cardsharps, and the thieves. Often the signature of gamblers and con artists.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_25",
+   "name": "Power",
+   "description": "Cash is king. The eye represents total oversight, the power to watch and control. Inked on those who hold the communal pot or deal with large amounts of black-market money.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_26",
+   "name": "Revolvers",
+   "description": "Represents the readiness to defend one’s interests through force. Worn by those convicted of armed offenses, clashes with the police, and violent settling of scores.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_27",
+   "name": "Prayer",
+   "description": "Symbolizes hope for forgiveness and repentance. However, in the criminal underworld, it is often used as pure sarcasm. This tattoo is chosen either by those who truly seek penance, or by those who mock the system by feigning humility they do not feel.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_3",
+   "name": "Joy",
+   "description": "A mockery of the law and a symbol for those who play by their own rules. Represents a cynical worldview and the credo: Seize the day and take any risk with a smirk.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_4",
+   "name": "Criminality",
+   "description": "An open admission of a life beyond the pale. Represents an unwavering commitment to the criminal path. A mark for those who refuse to cooperate with the authorities.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_5",
+   "name": "Eagle",
+   "description": "An eagle in mid-dive represents resolve and a readiness to strike. It is worn by those capable of moving from words to action without hesitation. A second eagle completes the look and emphasizes the wearer’s character.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_7",
+   "name": "Sorrow",
+   "description": "Silent grief for freedom. A mark for those who have served long sentences and kept their backbone intact. The choice of those who have embraced their dark side and know the true price of a life outside the system.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_8",
+   "name": "Flame",
+   "description": "A hot temper and a short fuse, ready to explode with anger at any moment. The wearer of this tattoo isn't afraid of conflict and will burn everything in their path to achieve their goal.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "tattoo_set_0_grade_9",
+   "name": "Eagle",
+   "description": "A mark of pride, independence, and a spirit so free it cannot be locked away. Side by side, these two birds represent raw strength and undisputed status.",
+   "category": "tattoo_set_0_grade"
+  },
+  {
+   "id": "toaster_1",
+   "name": "Goodhouse Toaster",
+   "description": "Made of cheap plastic. The toast pops out prematurely. Dirt cheap.",
+   "category": "toaster"
+  },
+  {
+   "id": "toy_1",
+   "name": "CollectiToy #1 Figure",
+   "description": "It stood on the shelf and watched me rob the apartment. Now it's going to gawk at the fence.",
+   "category": "toy"
+  },
+  {
+   "id": "toy_2",
+   "name": "CollectiToy #2 Figure",
+   "description": "The red series. Differs from the basic version only in plastic color and the inflated price.",
+   "category": "toy"
+  },
+  {
+   "id": "toy_3",
+   "name": "CollectiToy #3 Figure",
+   "description": "A black-and-white, \"noir\" version of a toy figure. Looks depressing, costs a lot.",
+   "category": "toy"
+  },
+  {
+   "id": "toy_4",
+   "name": "CollectiToy #4 Figure",
+   "description": "A kid in a cap. Limited edition. Geeks would kill for this plastic toy.",
+   "category": "toy"
+  },
+  {
+   "id": "toy_5",
+   "name": "CollectiToy x TA",
+   "description": "Made in collaboration with a fashion designer. He just slapped his name on it, and the price skyrocketed.",
+   "category": "toy"
+  },
+  {
+   "id": "uv_lamp_1",
+   "name": "UV Lamp",
+   "description": "A light source that accelerates plant growth. Can be placed on a Grow Table.",
+   "category": "uv_lamp"
+  },
+  {
+   "id": "uv_lamp_2",
+   "name": "UV Lamp",
+   "description": "A light source that accelerates plant growth. Can be placed on a Grow Table.",
+   "category": "uv_lamp"
+  },
+  {
+   "id": "uv_lamp_3",
+   "name": "UV Lamp",
+   "description": "A light source that accelerates plant growth. Can be placed on a Grow Table.",
+   "category": "uv_lamp"
+  },
+  {
+   "id": "valuable_cargo_1",
+   "name": "Valuable Cargo",
+   "description": "Can be opened at a Cargo Workbench.",
+   "category": "valuable_cargo"
+  },
+  {
+   "id": "vehicle_lockpick_1",
+   "name": "Trunk Lockpick",
+   "description": "A tool for breaking open the trunk of someone else's vehicle.",
+   "category": "vehicle_lockpick"
+  },
+  {
+   "id": "vest1_m1",
+   "name": "Light Body Armor",
+   "description": "Standard lightweight body armor.",
+   "category": "vest1"
+  },
+  {
+   "id": "vest1_m2",
+   "name": "Light MK2 Body Armor",
+   "description": "Modified light body armor with a moderate level of protection.",
+   "category": "vest1"
+  },
+  {
+   "id": "vest2_m1",
+   "name": "Medium Body Armor",
+   "description": "Standard medium body armor.",
+   "category": "vest2"
+  },
+  {
+   "id": "vest2_m2",
+   "name": "Medium MK2 Body Armor",
+   "description": "Modified medium body armor with a moderate level of protection.",
+   "category": "vest2"
+  },
+  {
+   "id": "vest2_m3",
+   "name": "Medium MK3 Body Armor",
+   "description": "Modified medium body armor with a maximum level of protection.",
+   "category": "vest2"
+  },
+  {
+   "id": "vest3_m1",
+   "name": "Assault Body Armor",
+   "description": "Standard assault body armor.",
+   "category": "vest3"
+  },
+  {
+   "id": "vest3_m2",
+   "name": "Heavy MK2 Body Armor",
+   "description": "Modified heavy body armor with a moderate level of protection.",
+   "category": "vest3"
+  },
+  {
+   "id": "vest3_m3",
+   "name": "Heavy MK3 Body Armor",
+   "description": "Modified heavy body armor with a maximum level of protection.",
+   "category": "vest3"
+  },
+  {
+   "id": "vest4_m1",
+   "name": "Heavy Body Armor",
+   "description": "Standard heavy body armor.",
+   "category": "vest4"
+  },
+  {
+   "id": "vest4_m2",
+   "name": "Assault MK2 Body Armor",
+   "description": "Modified assault body armor with a moderate level of protection.",
+   "category": "vest4"
+  },
+  {
+   "id": "vest4_m3",
+   "name": "Assault MK3 Body Armor",
+   "description": "Modified assault body armor with a maximum level of protection.",
+   "category": "vest4"
+  },
+  {
+   "id": "vest5_m1",
+   "name": "Bastion Body Armor",
+   "description": "Advanced assault body armor for extended combat operations.",
+   "category": "vest5"
+  },
+  {
+   "id": "vial_1",
+   "name": "Vial With Supplements",
+   "description": "Watered-down syrup. Looks like colored tap water.",
+   "category": "vial"
+  },
+  {
+   "id": "vial_2",
+   "name": "Vial With Liquid",
+   "description": "A medicine for the wealthy. It will save your life if you have money.",
+   "category": "vial"
+  },
+  {
+   "id": "vial_3",
+   "name": "Vial With Vaccine",
+   "description": "Liquid immunity. People will kill for this vial if an epidemic breaks out.",
+   "category": "vial"
+  },
+  {
+   "id": "vial_4",
+   "name": "Vial With Rare Medicine",
+   "description": "A murky goop. Could be medicine, could be poison. Not going to test it on myself.",
+   "category": "vial"
+  },
+  {
+   "id": "vial_5",
+   "name": "Cosmetic Ampule",
+   "description": "Face goop. Costs a fortune, but it's basically just water and grease.",
+   "category": "vial"
+  },
+  {
+   "id": "vial_6",
+   "name": "Medicinal Ampule",
+   "description": "There are a lot of zeros on the price tag. That means someone really needs it.",
+   "category": "vial"
+  },
+  {
+   "id": "vial_7",
+   "name": "Vial With Illegal Drug",
+   "description": "Banned in half of all countries. A rare but dangerous find.",
+   "category": "vial"
+  },
+  {
+   "id": "vinyl_1",
+   "name": "Platinum Disc",
+   "description": "",
+   "category": "vinyl"
+  },
+  {
+   "id": "vinyl_2",
+   "name": "Golden Disc",
+   "description": "Someone's ego, framed under glass. No point in hanging it on the wall. Better find a collector with cash to spare and sell it to them.",
+   "category": "vinyl"
+  },
+  {
+   "id": "vip_key_1",
+   "name": "Keycard",
+   "description": "Opens the secret warehouse in the Grand Hotel in Sunny Beach.",
+   "category": "vip_key"
+  },
+  {
+   "id": "vulture_m1",
+   "name": "Vulture 50 Mk1",
+   "description": "An iconic semi-automatic pistol.",
+   "category": "vulture"
+  },
+  {
+   "id": "vulture_m2",
+   "name": "Vulture 50 Mk2",
+   "description": "",
+   "category": "vulture"
+  },
+  {
+   "id": "wall_1",
+   "name": "Farm Fence",
+   "description": "A low fence to mark the boundaries of the territory.",
+   "category": "wall"
+  },
+  {
+   "id": "wall_2",
+   "name": "Mesh Fence",
+   "description": "A cheap fence made of construction mesh.",
+   "category": "wall"
+  },
+  {
+   "id": "wall_3",
+   "name": "Metal Fence",
+   "description": "A regular fence made of metal sheets.",
+   "category": "wall"
+  },
+  {
+   "id": "wall_4",
+   "name": "Concrete Fence",
+   "description": "A sturdy fence made of concrete and stone.",
+   "category": "wall"
+  },
+  {
+   "id": "watch_1",
+   "name": "PEGIUET Watch",
+   "description": "Simple strap, reliable mechanism. Swiss precision for those who value their time.",
+   "category": "watch"
+  },
+  {
+   "id": "watch_2",
+   "name": "CONSTERAN Watch",
+   "description": "A steel brick for your wrist. If the watch breaks, you can use it as a blunt weapon.",
+   "category": "watch"
+  },
+  {
+   "id": "watch_3",
+   "name": "PARDIN Watch",
+   "description": "Made of some curious alloy. Lightweight, feels kind of strange. Lovers of the exotic will appreciate it.",
+   "category": "watch"
+  },
+  {
+   "id": "watch_4",
+   "name": "NURDAN Watch",
+   "description": "An expensive skeleton watch. All the gears are visible. It's mesmerizing to watch them spin.",
+   "category": "watch"
+  },
+  {
+   "id": "watch_5",
+   "name": "POLEX Watch",
+   "description": "You can't just buy a watch like this, they are passed down through generations... or stolen from someone too careless.",
+   "category": "watch"
+  },
+  {
+   "id": "watch_6",
+   "name": "PENARAI Watch",
+   "description": "Rose gold. Looks flashy. Weighs a lot, though. Fences love this sort of thing.",
+   "category": "watch"
+  },
+  {
+   "id": "watchtower_1",
+   "name": "Car Lift",
+   "description": "An external car lift. Makes it easy to upgrade the underbody of a vehicle.",
+   "category": "watchtower"
+  },
+  {
+   "id": "water_pump_1",
+   "name": "Water Pump",
+   "description": "A device for water supply and circulation. Can be placed on a Grow Table.",
+   "category": "water_pump"
+  },
+  {
+   "id": "water_pump_2",
+   "name": "Water Pump",
+   "description": "A device for water supply and circulation. Can be placed on a Grow Table.",
+   "category": "water_pump"
+  },
+  {
+   "id": "water_pump_3",
+   "name": "Water Pump",
+   "description": "A device for water supply and circulation. Can be placed on a Grow Table.",
+   "category": "water_pump"
+  },
+  {
+   "id": "weapon_cleaning_1",
+   "name": "Gun Cleaning Kit",
+   "description": "A cleaning rod and some gun grease. Cleaning the barrel is tedious, but life is more important than being lazy.",
+   "category": "weapon_cleaning"
+  },
+  {
+   "id": "weapon_cleaning_2",
+   "name": "Professional Gun Cleaning Kit",
+   "description": "A whole suitcase full of tools. For those who love their gun more than their mother.",
+   "category": "weapon_cleaning"
+  },
+  {
+   "id": "weapon_cleaning_3",
+   "name": "Tactical Gun Cleaning Kit",
+   "description": "Professional chemicals and brushes. If I break the seal, it will lose its value. Better sell it as is.",
+   "category": "weapon_cleaning"
+  },
+  {
+   "id": "weapon_trinket_1",
+   "name": "Tactical Flashlight",
+   "description": "Shines brightly, but the battery is almost dead. Better sell it before it goes out for good.",
+   "category": "weapon_trinket"
+  },
+  {
+   "id": "weapon_trinket_2",
+   "name": "Ballistic Chronograph",
+   "description": "A toy for professional gunsmiths. I have no use for measuring bullet velocity, but the fence will pay generously for it.",
+   "category": "weapon_trinket"
+  },
+  {
+   "id": "weapon_trinket_3",
+   "name": "Drone Controller",
+   "description": "An encrypted remote control for an elite drone. Useless without the drone itself, but someone will pay a fortune for it.",
+   "category": "weapon_trinket"
+  },
+  {
+   "id": "weapon_trinket_4",
+   "name": "Gyroscope",
+   "description": "I have no idea what it's for. But it looks too expensive to be useless.",
+   "category": "weapon_trinket"
+  },
+  {
+   "id": "weapon_trinket_5",
+   "name": "Modern Compass",
+   "description": "With something like this, you definitely won't get lost. And I'm sure there'll be a buyer for it.",
+   "category": "weapon_trinket"
+  },
+  {
+   "id": "weapon_trinket_6",
+   "name": "Tactical Sensor",
+   "description": "Looks like military equipment. Things like that are rarely cheap.",
+   "category": "weapon_trinket"
+  },
+  {
+   "id": "weapon_trinket_8",
+   "name": "Chronograph",
+   "description": "Beautiful watches never go out of style. Especially ones like this.",
+   "category": "weapon_trinket"
+  },
+  {
+   "id": "weapon_trinket_9",
+   "name": "Ballistics Computer",
+   "description": "Too difficult for me to handle. But all these microchips must make it worth the price.",
+   "category": "weapon_trinket"
+  },
+  {
+   "id": "weaponparts_box_1",
+   "name": "Weapon Parts",
+   "description": "Pins and springs. Small parts that are always getting lost.",
+   "category": "weaponparts_box"
+  },
+  {
+   "id": "workshop_building_1",
+   "name": "Workshop",
+   "description": "An outbuilding for accommodating a large number of additional workbenches.",
+   "category": "workshop_building"
+  },
+  {
+   "id": "yacht_key_1",
+   "name": "Yacht Key",
+   "description": "Access to a floating palace. I can't steal a yacht, but those who can will pay a fortune for this key.",
+   "category": "yacht_key"
+  }
+ ]
+}

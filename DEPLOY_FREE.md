@@ -65,5 +65,6 @@ For a hobby or demonstration application this configuration is suitable. A servi
 - **Render reports missing environment variables:** set both `SUPABASE_URL` and `SUPABASE_SECRET_KEY` in the service environment page, then redeploy.
 - **Database errors after startup:** rerun `supabase/schema.sql` in the Supabase SQL Editor and verify the URL/key belong to the same project.
 - **`Database request failed (404)`:** `SUPABASE_URL` must be the base Project URL, with no `/rest/v1` suffix, and the linked Supabase project must contain the `public.app_users` table. Run the verification query above, then redeploy Render.
+- **`permission denied for table app_users` / error code `42501`:** run the latest complete `supabase/schema.sql` file in the SQL Editor. It grants only the server-side `service_role` the `select`, `insert`, and `update` permissions that this app needs. Do not grant the table to `anon` or `authenticated`.
 - **Login disappears after deployment:** confirm the app is using the two Supabase variables; do not rely on `data/users.json` in a hosted Free service.
 - **First page is slow:** this is expected when a Free Render service is waking from idle.

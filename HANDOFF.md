@@ -34,6 +34,8 @@ The deployed server reported `Database request failed (404)` during login, at th
 
 After the user reported that the 404 persisted, `server.js` was updated to include the safe, truncated response body from Supabase in Render logs. The next deployment log will identify whether the endpoint URL is incorrect, the table is absent from the REST schema cache, or another Supabase configuration issue is responsible. No secrets are included in this additional error message.
 
+The detailed response was `42501 permission denied for table app_users` and explicitly named the missing `service_role` grant. `supabase/schema.sql` now grants `select`, `insert`, and `update` on `public.app_users` to `service_role` only; this matches the server's database operations and keeps browser roles unprivileged. The user must run the updated schema SQL in their Supabase SQL Editor, then retry registration/login.
+
 ## Current task status
 
 **Complete:** The requested AI-continuation document has been added.

@@ -266,13 +266,13 @@ a.btn{text-decoration:none;display:inline-block}
 <div class="wrap">
   <!-- Application title and lightweight build metadata (filled by JavaScript). -->
   <header>
-    <h1>ROB RUN <span>Raid Planner</span></h1>
-    <div class="meta" id="meta"></div>
+    <h1>ROB RUN <span>Assistant</span></h1>
+    <div class="meta"><span id="meta"></span> <span id="auth-user"></span> <a id="admin-link" class="btn ghost" href="admin.html" hidden>Admin</a> <button id="logout-btn" class="btn ghost" type="button">Logout</button></div>
   </header>
   <!-- Primary navigation: each button selects the section with the matching data-v. -->
   <nav class="tabs" role="tablist">
     <button role="tab" id="t-plan" aria-selected="true" data-v="plan">วางแผนปล้น</button>
-    <button role="tab" id="t-key" aria-selected="false" data-v="key">หาจากกุญแจ</button>
+    <button role="tab" id="t-key" aria-selected="false" data-v="key">จุดหากุญแจ</button>
     <button role="tab" id="t-barter" aria-selected="false" data-v="barter">คำนวณแลกของ</button>
     <button role="tab" id="t-price" aria-selected="false" data-v="price">เช็คราคา</button>
     <button role="tab" id="t-coll" aria-selected="false" data-v="coll">Collection</button>
@@ -430,6 +430,17 @@ a.btn{text-decoration:none;display:inline-block}
      APPLICATION LOGIC: rendering, interaction state, scanner and live mode
      ======================================================================== -->
 <script>
+// Authentication guard: this page is available only from the local server.
+(async () => {
+  try {
+    const response = await fetch('/api/me', { cache: 'no-store' });
+    const data = await response.json();
+    if (!data.user) throw new Error('not signed in');
+    document.getElementById('auth-user').textContent = `· ${data.user.username}`;
+    document.getElementById('admin-link').hidden = data.user.role !== 'admin';
+    document.getElementById('logout-btn').addEventListener('click', async () => { await fetch('/api/logout', { method: 'POST' }); location.replace('login.html'); });
+  } catch (_) { location.replace('login.html'); }
+})();
 /*
   Code map
   1. Catalog setup and reusable helpers
@@ -460,7 +471,7 @@ const bImg = b => `<img class="bimg" src="${esc(b.ic)}" alt="" loading="lazy" on
 // Persist only UI choices; a browser that blocks localStorage still works with defaults.
 const store = {get(k,d){try{return JSON.parse(localStorage.getItem('rr_'+k))??d}catch(e){return d}}, set(k,v){try{localStorage.setItem('rr_'+k,JSON.stringify(v))}catch(e){}}};
 
-$('#meta').textContent = `ข้อมูล build ${DATA.build} · ${DATA.date} · ใช้ส่วนตัว`;
+$('#meta').textContent = `Build ใช้ส่วนตัว`;
 
 // Fill groups shown in the raid-plan summary.
 const FILLS = [

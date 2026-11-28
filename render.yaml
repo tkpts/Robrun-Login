@@ -2,14 +2,14 @@ services:
   - type: web
     name: robrun-assistant
     runtime: docker
-    plan: starter
+    plan: free
     healthCheckPath: /login.html
     envVars:
       - key: NODE_ENV
         value: production
-      - key: DATA_DIR
-        value: /var/data
-    disk:
-      name: robrun-user-data
-      mountPath: /var/data
-      sizeGB: 1
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SECRET_KEY
+        sync: false

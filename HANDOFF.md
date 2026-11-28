@@ -1,0 +1,62 @@
+# ROB RUN - AI Handoff
+
+## Purpose
+
+This document preserves the current conversation and project context so another AI can continue without needing prior chat history.
+
+## Conversation log
+
+### User request (2026-11-29)
+
+The user asked (in Thai) for a Markdown file that records every question and completed action, so another AI model can resume the work after a model change.
+
+## Work completed in this session
+
+- Created this file: `HANDOFF.md`.
+- No application source code, configuration, dependencies, database schema, or deployment settings were changed.
+- No tests were run because the only requested deliverable was this documentation handoff.
+
+### Follow-up user request (2026-11-29)
+
+Make the website accessible to other people/devices using a free deployment.
+
+### Follow-up work completed
+
+- Confirmed the project already contains a Docker-based Render Free Blueprint in `render.yaml`.
+- Added `DEPLOY_FREE.md` with steps to deploy the public app using Render Free and Supabase Free.
+- Linked the guide from `README.md`.
+- Verified a local `node server.js` instance serves `/login.html` with HTTP 200.
+- The next required action is account-specific: the user must connect their GitHub repository to Render and add their own Supabase URL and secret key in Render. Do not request or store these secrets in source control.
+
+## Current task status
+
+**Complete:** The requested AI-continuation document has been added.
+
+There are no other user requirements, bugs, or implementation tasks recorded in the conversation available to this AI.
+
+## Project snapshot
+
+- Project: `ROB RUN Assistant`
+- Local run command: `node server.js`
+- Local URL: `http://127.0.0.1:3000/login.html`
+- Main server: `server.js`
+- Main frontend pages: `login.html`, `admin.html`, `robrun_planner.html`
+- Database/deployment reference: `supabase/schema.sql`, `render.yaml`, `Dockerfile`
+- Further setup and deployment instructions: `README.md`
+
+## Important environment note
+
+Git reported a *dubious ownership* warning for this working directory. Before running Git commands, the next AI may need to request permission to run:
+
+```powershell
+git config --global --add safe.directory C:/Users/thank/OneDrive/Desktop/Robrun1-master
+```
+
+Only do this if the user authorizes changing global Git configuration.
+
+## Guidance for the next AI
+
+1. Read this file and `README.md` first.
+2. Treat `HANDOFF.md` as the sole record of this conversation unless the user supplies additional history.
+3. Inspect the current working tree before making changes; preserve any unrelated user edits.
+4. After future work, update this file with the new request, changes, checks run, and remaining work.

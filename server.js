@@ -26,7 +26,10 @@ function toRow(user) { return { id: user.id, username: user.username, password_h
 function safeUser(user) { return { id: user.id, username: user.username, role: user.role, active: user.active, banned: !!user.banned, bannedAt: user.bannedAt || null, bannedReason: user.bannedReason || '', createdAt: user.createdAt }; }
 async function db(pathname, options = {}) {
   const response = await fetch(`${SUPABASE_URL}/rest/v1/${pathname}`, { ...options, headers: { apikey: SUPABASE_SECRET_KEY, Authorization: `Bearer ${SUPABASE_SECRET_KEY}`, 'Content-Type': 'application/json', Prefer: 'return=representation', ...(options.headers || {}) } });
-  if (!response.ok) throw new Error(`Database request failed (${response.status})`);
+  if (!response.ok) {
+    const detail = (await response.text()).replace(/\s+/g, ' ').trim().slice(0, 500);
+    throw new Error(`Database request failed (${response.status})${detail ? `: ${detail}` : ''}`);
+  }
   return response.status === 204 ? null : response.json();
 }
 async function allUsers() { return remoteDb ? (await db('app_users?select=*')).map(toUser) : localUsers().map(toUser); }

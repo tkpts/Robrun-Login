@@ -28,6 +28,12 @@ Make the website accessible to other people/devices using a free deployment.
 - Verified a local `node server.js` instance serves `/login.html` with HTTP 200.
 - The next required action is account-specific: the user must connect their GitHub repository to Render and add their own Supabase URL and secret key in Render. Do not request or store these secrets in source control.
 
+### Deployment troubleshooting (2026-11-29)
+
+The deployed server reported `Database request failed (404)` during login, at the request to Supabase REST endpoint `app_users`. This indicates either the `public.app_users` table was not created in the selected Supabase project, or `SUPABASE_URL` was entered with `/rest/v1` already appended (the server appends that path itself). The required remediation is documented in `DEPLOY_FREE.md`; it must be performed by the user in their Supabase and Render dashboards.
+
+After the user reported that the 404 persisted, `server.js` was updated to include the safe, truncated response body from Supabase in Render logs. The next deployment log will identify whether the endpoint URL is incorrect, the table is absent from the REST schema cache, or another Supabase configuration issue is responsible. No secrets are included in this additional error message.
+
 ## Current task status
 
 **Complete:** The requested AI-continuation document has been added.

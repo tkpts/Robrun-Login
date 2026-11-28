@@ -20,10 +20,20 @@ Create a new GitHub repository, then commit and push this project. Keep the repo
 1. Create a new Supabase project on the Free plan.
 2. Open **SQL Editor** and run the entire file [`supabase/schema.sql`](supabase/schema.sql).
 3. In **Connect**, copy:
-   - Project URL -> `SUPABASE_URL`
+   - Project URL -> `SUPABASE_URL` (use only `https://PROJECT_REF.supabase.co`; do **not** add `/rest/v1`)
    - Secret API key -> `SUPABASE_SECRET_KEY`
 
 The secret API key belongs only in Render's environment variables. Never place it in browser JavaScript or commit it to Git.
+
+### Verify the database table
+
+Before deploying, run this in the Supabase SQL Editor:
+
+```sql
+select to_regclass('public.app_users');
+```
+
+It must return `public.app_users`. If it returns `null`, run the complete `supabase/schema.sql` file again in this same Supabase project.
 
 ## 3. Deploy on Render
 
@@ -54,5 +64,6 @@ For a hobby or demonstration application this configuration is suitable. A servi
 
 - **Render reports missing environment variables:** set both `SUPABASE_URL` and `SUPABASE_SECRET_KEY` in the service environment page, then redeploy.
 - **Database errors after startup:** rerun `supabase/schema.sql` in the Supabase SQL Editor and verify the URL/key belong to the same project.
+- **`Database request failed (404)`:** `SUPABASE_URL` must be the base Project URL, with no `/rest/v1` suffix, and the linked Supabase project must contain the `public.app_users` table. Run the verification query above, then redeploy Render.
 - **Login disappears after deployment:** confirm the app is using the two Supabase variables; do not rely on `data/users.json` in a hosted Free service.
 - **First page is slow:** this is expected when a Free Render service is waking from idle.

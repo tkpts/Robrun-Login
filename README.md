@@ -1,15 +1,34 @@
 # ROB RUN Assistant
 
-## เริ่มระบบ
-
-ต้องมี Node.js LTS จากนั้นเปิด PowerShell ในโฟลเดอร์นี้และรัน:
+## Run locally
 
 ```powershell
 node server.js
 ```
 
-เปิด [http://127.0.0.1:3000/login.html](http://127.0.0.1:3000/login.html) ห้ามเปิด `robrun_planner.html` โดยตรง เพราะระบบ Login ต้องทำงานผ่าน server
+Open `http://127.0.0.1:3000/login.html`.
 
-บัญชีที่ Register ครั้งแรกจะได้รับสิทธิ์ `admin` อัตโนมัติ จากนั้นเข้า `/admin.html` เพื่อกำหนดบทบาทหรือปิดการใช้งานบัญชีอื่นได้
+## Deploy publicly
 
-ระบบนี้ผูก server ไว้กับเครื่องนี้ (`127.0.0.1`) เท่านั้น หากต้องการนำขึ้นอินเทอร์เน็ต ควรใช้ HTTPS, ฐานข้อมูลจริง และกำหนดขั้นตอนสร้างบัญชีแอดมินผ่านตัวแปรแวดล้อมก่อนเปิดใช้งาน
+This project includes a `Dockerfile` and is ready for any Docker-compatible hosting service. Set these environment variables on the host:
+
+```text
+NODE_ENV=production
+DATA_DIR=/data
+```
+
+Attach a persistent volume at `/data`. It stores the user database and must persist across redeploys. Serve the site through an HTTPS domain; production session cookies are marked `Secure` automatically.
+
+```powershell
+docker build -t robrun .
+docker run -d --name robrun -p 3000:3000 -v robrun-data:/data -e NODE_ENV=production robrun
+```
+
+The first registered account becomes admin. Use `/admin.html` to manage roles, passwords, temporary suspension, and bans.
+
+## Deploy on Render
+
+1. Push this project to a GitHub repository.
+2. In Render, choose **New** → **Blueprint** and connect that repository.
+3. Render detects `render.yaml`. Create the service on the `starter` plan because persistent disks are required to retain user accounts.
+4. After deployment, open the generated `onrender.com` URL and register the first admin account.

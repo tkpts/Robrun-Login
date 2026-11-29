@@ -16,6 +16,13 @@ The user asked (in Thai) for a Markdown file that records every question and com
 - No application source code, configuration, dependencies, database schema, or deployment settings were changed.
 - No tests were run because the only requested deliverable was this documentation handoff.
 
+### Follow-up feature work (2026-11-29)
+
+- Added a browser-local **Command Center** tab in `robrun_planner.html`. It turns the existing selected raid route and latest inventory scan into a concise next-action plan for money, Collection, raid preparation, or inventory review. It can copy that summary for use in an AI chat.
+- Added a browser-local **Roulette Log & Analysis** panel. It supports confirmed manual entry (`0`–`36` and `00`), pasted batches, image attachment for human verification, recent-history display, descriptive counts (colour, odd/even, high/low), deletion, local clear, and a copyable AI report. Its text explicitly states that this is history analysis—not a prediction system—because fair roulette spins are independent.
+- Roulette history is capped at 500 verified entries and stored only in the user's browser local storage. Attached images are previewed for the current page only and are not uploaded or persisted.
+- Verified the inline planner JavaScript parses and ran `node --test --test-isolation=none tests/*.test.cjs`: 37 passed, 0 failed.
+
 ### Follow-up user request (2026-11-29)
 
 Make the website accessible to other people/devices using a free deployment.

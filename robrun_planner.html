@@ -302,8 +302,44 @@ body{min-height:100vh;padding:28px max(24px,env(safe-area-inset-right,0px)) 52px
     <button role="tab" id="t-coll" aria-selected="false" data-v="coll">Collection</button>
     <button role="tab" id="t-val" aria-selected="false" data-v="val">ของมีค่า</button>
     <button role="tab" id="t-scan" aria-selected="false" data-v="scan">สแกนรูป</button>
+    <button role="tab" id="t-command" aria-selected="false" data-v="command">Command Center</button>
   </nav>
   </aside>
+
+  <!-- COMMAND CENTER: personal, browser-local planning and roulette record analysis. -->
+  <section id="v-command" hidden>
+    <style>
+      .command-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);gap:18px}.command-grid .panel{min-width:0}.cmd-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}.cmd-card{padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--chip)}.cmd-card b{display:block;font:700 22px var(--display);color:var(--ink)}.cmd-card span{font-size:12px;color:var(--muted)}.rr-history{display:flex;flex-wrap:wrap;gap:6px;min-height:31px;margin:10px 0}.rr-ball{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;font:700 12px var(--display);color:#fff;background:#168a5e}.rr-ball.black{background:#26394d}.rr-ball.zero{background:#178a5c}.rr-list{max-height:250px;overflow:auto}.rr-row{display:grid;grid-template-columns:54px 1fr auto;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}.rr-preview{max-width:100%;max-height:150px;display:none;margin-top:10px;border:1px solid var(--line);border-radius:8px}.cmd-output{white-space:pre-wrap;line-height:1.7}.cmd-warning{border-left:4px solid #d99a00;padding:10px 12px;background:#fff8df;color:#775400;border-radius:5px;font-size:13px;line-height:1.55}.command-grid textarea{min-height:86px;resize:vertical}@media(max-width:820px){.command-grid{grid-template-columns:1fr}.cmd-cards{grid-template-columns:1fr 1fr}}
+    </style>
+    <div class="command-grid">
+      <div class="panel">
+        <h2>Command Center</h2>
+        <p class="note">วางเป้าหมาย แล้วให้เว็บจัดลำดับสิ่งที่ทำได้จากข้อมูล ROB RUN ที่มีอยู่ในเว็บนี้ ข้อมูลส่วนตัวถูกเก็บในเบราว์เซอร์เครื่องนี้เท่านั้น</p>
+        <div class="controls">
+          <select id="cmdgoal"><option value="money">หาเงิน / ของขาย</option><option value="collection">ทำ Collection ให้ครบ</option><option value="raid">เตรียมเส้นทางปล้น</option><option value="inventory">ตรวจของจากภาพล่าสุด</option></select>
+          <input id="cmdbudget" type="number" min="0" step="1000" placeholder="เป้าหมายเงิน (ไม่บังคับ)">
+          <button class="btn" type="button" id="cmdrun">สร้างแผน</button>
+          <button class="btn ghost" type="button" id="cmdscan">ใช้ผลสแกนล่าสุด</button>
+        </div>
+        <div class="cmd-cards" id="cmdcards"></div>
+        <div class="cmd-warning">Command Center ช่วยจัดการข้อมูลและวางแผนจากรายการไอเท็ม/อาคารที่มี ไม่ได้ควบคุมเกม, อ่านข้อมูลลับ หรือเล่นแทนผู้ใช้</div>
+        <div class="panel" style="margin-top:14px;padding:15px"><h3 style="margin-top:0">Next Best Action</h3><div id="cmdout" class="cmd-output note"></div><div class="controls" style="margin-top:12px"><button class="btn ghost" type="button" id="cmdcopy">คัดลอกสรุปสำหรับ AI</button></div></div>
+      </div>
+      <div class="panel">
+        <h2>Roulette Log &amp; Analysis</h2>
+        <p class="note">บันทึกผลเพื่อดูสถิติย้อนหลัง ไม่ใช่เครื่องทำนายผลตาถัดไป: รูเล็ตที่สุ่มยุติธรรมทำให้แต่ละตาเป็นอิสระ</p>
+        <div class="controls"><input id="rrvalue" inputmode="numeric" maxlength="2" placeholder="ผล: 0–36 หรือ 00"><button class="btn" type="button" id="rradd">บันทึกผล</button></div>
+        <div class="controls"><input id="rrimage" type="file" accept="image/*" aria-label="แนบภาพหน้าจอผล"><button class="btn ghost" type="button" id="rrpaste">วางผลหลายตา</button><button class="btn ghost" type="button" id="rrcopy">คัดลอกรายงาน AI</button></div>
+        <img id="rrpreview" class="rr-preview" alt="ตัวอย่างภาพหน้าจอที่จะใช้ตรวจผลด้วยตนเอง">
+        <textarea id="rrbulk" hidden placeholder="วางผล เช่น 32, 0, 15, 00, 7"></textarea>
+        <div class="cmd-cards" id="rrstats"></div>
+        <div class="rr-history" id="rrballs" aria-label="ผล 24 ตาล่าสุด"></div>
+        <div id="rrnote" class="note"></div>
+        <div class="rr-list" id="rrlist"></div>
+        <div class="controls" style="margin-top:12px"><button class="btn ghost" type="button" id="rrclear">ล้างประวัติในเครื่อง</button></div>
+      </div>
+    </div>
+  </section>
 
   <!-- SCREENSHOT SCANNER: accepts uploads, clipboard images and shared-screen frames. -->
   <section id="v-scan" class="scanv" hidden>
@@ -509,7 +545,7 @@ const FILLS = [
 /* ---------- tab navigation: show one tool section and remember the selection ---------- */
 function show(v){
   document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected', b.dataset.v===v));
-  ['plan','key','barter','price','coll','val','scan'].forEach(x=>$('#v-'+x).hidden = x!==v);
+  ['plan','key','barter','price','coll','val','scan','command'].forEach(x=>$('#v-'+x).hidden = x!==v);
   if (v==='scan') loadScanner();
   store.set('tab', v);
 }
@@ -1122,8 +1158,74 @@ $('#livemode').addEventListener('change', () => { store.set('livemode', $('#live
   if (LIVE.timer && LIVE.poll) { clearInterval(LIVE.timer); LIVE.timer = setInterval(LIVE.poll, Math.round(1000 / c.fps)); }
 });
 window.addEventListener('pagehide', liveStop);
+
+/* ---------- command center: local planning plus descriptive roulette history ---------- */
+function copyText(value, message){
+  const done = () => { if (message) message.textContent = 'คัดลอกแล้ว — นำไปวางใน AI เพื่อขอคำอธิบายต่อได้'; };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(value).then(done).catch(() => {});
+  else { const t=document.createElement('textarea'); t.value=value; t.style.position='fixed'; t.style.opacity='0'; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); done(); }
+}
+function commandSummary(){
+  const goal = $('#cmdgoal').value, target = Math.max(0, Number($('#cmdbudget').value)||0);
+  const raids = BL.filter(b=>selected.has(b.n));
+  const scanItems = scanState?.items || [];
+  const sell = scanItems.filter(x=>x.dec==='s').reduce((a,x)=>a+(sellOf(x.id)||0),0);
+  const collItems = scanItems.filter(x=>x.dec==='c'&&!x.unsure).length;
+  const routeLoot = [...new Set(raids.flatMap(b=>b.loot||[]))].filter(id=>I[id]);
+  const routeTop = routeLoot.sort((a,b)=>(sellOf(b)||0)-(sellOf(a)||0)).slice(0,5);
+  let lines = [];
+  if (goal==='money') {
+    lines = [`เป้าหมาย: ${target ? money(target) : 'เพิ่มเงิน/ของขาย'}`, scanItems.length ? `จากภาพล่าสุด มีของที่ระบบจัดเป็น “ขายได้” ${scanItems.filter(x=>x.dec==='s').length} ชิ้น มูลค่าฐานโดยประมาณ ${money(sell)}.` : 'เริ่มจากแท็บ “สแกนรูป” เพื่อให้ระบบรู้ของในกระเป๋าปัจจุบัน', raids.length ? `เส้นทางที่เลือก: ${raids.map(b=>b.n).join(' → ')}. ของมูลค่าสูงที่อาจพบ: ${routeTop.map(nm).join(', ') || 'ไม่มีข้อมูล'}.` : 'เลือกอาคารในแท็บ “วางแผนปล้น” แล้วกลับมาสร้างแผนอีกครั้ง.', 'ตัดสินใจจากผลลัพธ์จริงในเกมทุกครั้ง เพราะ loot เป็นข้อมูลอ้างอิง ไม่ใช่การรับประกันผลตอบแทน.'];
+  } else if (goal==='collection') {
+    lines = [`จากผลสแกนล่าสุด: พบของ Collection ที่ยืนยันได้ ${collItems} ชิ้น.`, 'เปิดแท็บ Collection แล้วเลือก “ยังเก็บไม่ครบ” เพื่อดูชิ้นที่ขาดก่อนเก็บเพิ่ม.', 'หากมีรูปใหม่ ให้สแกนและกด “ติ๊กของ Collection ที่เจอ” เพื่ออัปเดตความคืบหน้า.'];
+  } else if (goal==='raid') {
+    lines = [raids.length ? `เตรียมเส้นทาง: ${raids.map(b=>b.n).join(' → ')}` : 'ยังไม่ได้เลือกอาคาร — ไปเลือกอย่างน้อยหนึ่งจุดในแท็บวางแผนปล้น.', raids.length ? `รายการของที่อาจพบ ${routeLoot.length} แบบ; มูลค่าสูงสุดตามฐานข้อมูล: ${routeTop.map(nm).join(', ') || '—'}.` : '', 'ตรวจคีย์ เครื่องมือ และพื้นที่กระเป๋าก่อนเริ่ม; ระบบนี้เป็น checklist ไม่ได้เข้าเล่นแทน.'];
+  } else {
+    lines = [scanItems.length ? `ภาพล่าสุดพบ ${scanItems.length} ชิ้น: Collection ${collItems}, ของใช้ ${scanItems.filter(x=>x.dec==='k').length}, ขายได้ ${scanItems.filter(x=>x.dec==='s').length}, ต้องตรวจเอง ${scanItems.filter(x=>x.unsure).length}.` : 'ยังไม่มีผลสแกน ให้เปิดแท็บสแกนรูปแล้วอัปโหลดหรือวางภาพ inventory.', scanItems.length ? `มูลค่าฐานของที่ระบบเสนอให้ขาย: ${money(sell)}.` : '', 'ตรวจรายการที่มีสถานะ “ไม่แน่ใจ” ก่อนขายหรือใช้ไอเท็ม.'];
+  }
+  return {raids,scanItems,sell,collItems,text:lines.filter(Boolean).join('\n\n')};
+}
+function renderCommand(){
+  const d=commandSummary();
+  $('#cmdcards').innerHTML = `<div class="cmd-card"><span>อาคารในแผน</span><b>${d.raids.length}</b></div><div class="cmd-card"><span>รายการจากภาพล่าสุด</span><b>${d.scanItems.length}</b></div><div class="cmd-card"><span>มูลค่าที่เสนอขาย</span><b>${money(d.sell)}</b></div>`;
+  $('#cmdout').textContent=d.text;
+}
+$('#cmdrun').addEventListener('click',renderCommand);
+$('#cmdgoal').addEventListener('change',renderCommand);
+$('#cmdscan').addEventListener('click',()=>{ if(!scanState){ show('scan'); $('#scanmsg').textContent='สแกนภาพ inventory ก่อน แล้วกลับมาที่ Command Center ได้'; return; } renderCommand(); });
+$('#cmdcopy').addEventListener('click',()=>copyText('ROB RUN Command Center\n\n'+commandSummary().text,$('#cmdout')));
+
+const RR_RED = new Set([1,3,5,7,9,12,14,16,18,19,21,23,25,27,30,32,34,36]);
+let rrHistory = store.get('rouletteHistory',[]).filter(x=>x&&/^(?:[0-9]|[12][0-9]|3[0-6]|00)$/.test(String(x.v))).slice(-500);
+let rrPreviewUrl = null;
+function rrClass(v){ return v==='0'||v==='00' ? 'zero' : RR_RED.has(+v) ? 'red' : 'black'; }
+function rrLabel(v){ return v==='0'||v==='00' ? 'green' : RR_RED.has(+v) ? 'red' : 'black'; }
+function rrReport(){
+  const h=rrHistory, n=h.length, vals=h.map(x=>String(x.v)), nums=vals.filter(v=>v!=='0'&&v!=='00').map(Number);
+  const count=(fn)=>vals.filter(fn).length, red=count(v=>RR_RED.has(+v)), black=count(v=>v!=='0'&&v!=='00'&&!RR_RED.has(+v)), green=n-red-black;
+  const even=nums.filter(v=>v%2===0).length, odd=nums.length-even, high=nums.filter(v=>v>=19).length, low=nums.length-high;
+  const freq={}; vals.forEach(v=>freq[v]=(freq[v]||0)+1); const top=Object.entries(freq).sort((a,b)=>b[1]-a[1]||(+a[0])-(+b[0])).slice(0,5);
+  const last=vals[vals.length-1], colorRun=last ? [...vals].reverse().findIndex(v=>rrLabel(v)!==rrLabel(last)) : 0;
+  return {n,red,black,green,even,odd,high,low,top,last,colorRun:colorRun<0?0:colorRun};
+}
+function renderRoulette(){
+  const r=rrReport();
+  $('#rrstats').innerHTML = `<div class="cmd-card"><span>จำนวนผล</span><b>${r.n}</b></div><div class="cmd-card"><span>แดง / ดำ / เขียว</span><b>${r.red}/${r.black}/${r.green}</b></div><div class="cmd-card"><span>คี่ / คู่</span><b>${r.odd}/${r.even}</b></div>`;
+  $('#rrballs').innerHTML=rrHistory.slice(-24).reverse().map(x=>`<span class="rr-ball ${rrClass(String(x.v))}" title="${new Date(x.t).toLocaleString()}">${esc(x.v)}</span>`).join('') || '<span class="note">ยังไม่มีผล บันทึกตัวเลขหรือวางรายการผลด้านบน</span>';
+  $('#rrlist').innerHTML=rrHistory.slice(-20).reverse().map((x,i)=>`<div class="rr-row"><span class="rr-ball ${rrClass(String(x.v))}">${esc(x.v)}</span><span>${rrLabel(String(x.v))} · ${new Date(x.t).toLocaleString()}</span><button class="btn ghost" type="button" data-rr-del="${rrHistory.length-1-i}">ลบ</button></div>`).join('');
+  $('#rrnote').textContent = r.n ? `เลขที่ออกบ่อยในชุดข้อมูลนี้: ${r.top.map(([v,c])=>`${v} (${c})`).join(', ')}. ${r.colorRun>1?`สีล่าสุดติดกัน ${r.colorRun} ตา. `:''}เป็นสถิติย้อนหลังเท่านั้น—ไม่เพิ่มโอกาสของผลตาถัดไปในรูเล็ตที่สุ่มยุติธรรม.` : 'เพิ่มข้อมูลมากพอจึงจะอ่าน distribution ได้; ผลน้อย ๆ มีความผันผวนสูง.';
+}
+function addRoulette(value){ const v=String(value).trim(); if(!/^(?:[0-9]|[12][0-9]|3[0-6]|00)$/.test(v)){ $('#rrnote').textContent='กรอกได้เฉพาะ 0–36 หรือ 00'; return false; } rrHistory.push({v,t:new Date().toISOString()}); rrHistory=rrHistory.slice(-500); store.set('rouletteHistory',rrHistory); renderRoulette(); return true; }
+$('#rradd').addEventListener('click',()=>{if(addRoulette($('#rrvalue').value)) $('#rrvalue').value='';});
+$('#rrvalue').addEventListener('keydown',e=>{if(e.key==='Enter') $('#rradd').click();});
+$('#rrpaste').addEventListener('click',()=>{ const b=$('#rrbulk'); b.hidden=!b.hidden; if(!b.hidden){b.focus(); return;} const vals=b.value.match(/(?:00|(?:[0-9]|[12][0-9]|3[0-6]))/g)||[]; let added=0; vals.forEach(v=>{if(addRoulette(v)) added++;}); b.value=''; $('#rrnote').textContent=`เพิ่มผล ${added} ตาแล้ว; ตรวจทานตัวเลขก่อนนำไปวิเคราะห์.`; });
+$('#rrimage').addEventListener('change',e=>{ const f=e.target.files[0]; if(!f)return; if(rrPreviewUrl)URL.revokeObjectURL(rrPreviewUrl); rrPreviewUrl=URL.createObjectURL(f); const im=$('#rrpreview'); im.src=rrPreviewUrl; im.style.display='block'; $('#rrnote').textContent='ภาพนี้แสดงไว้เพื่อตรวจผลด้วยตนเอง แล้วกรอก/วางผลที่อ่านได้ด้านบน; ไม่มี OCR ในตัว จึงไม่บันทึกเลขที่เดาแบบไม่ยืนยัน.'; });
+$('#rrcopy').addEventListener('click',()=>{const r=rrReport(); copyText(`Roulette history report (descriptive only; do not treat as a prediction)\nSpins: ${r.n}\nRed/Black/Green: ${r.red}/${r.black}/${r.green}\nOdd/Even: ${r.odd}/${r.even}\nLow(1-18)/High(19-36): ${r.low}/${r.high}\nMost frequent: ${r.top.map(([v,c])=>v+'='+c).join(', ')}\nLatest 24: ${rrHistory.slice(-24).map(x=>x.v).join(', ')}`,$('#rrnote'));});
+$('#rrclear').addEventListener('click',()=>{ if(!rrHistory.length||!confirm('ล้างประวัติรูเล็ตที่เก็บในเบราว์เซอร์นี้?'))return; rrHistory=[];store.set('rouletteHistory',rrHistory);renderRoulette();});
+$('#rrlist').addEventListener('click',e=>{const b=e.target.closest('[data-rr-del]');if(!b)return;rrHistory.splice(+b.dataset.rrDel,1);store.set('rouletteHistory',rrHistory);renderRoulette();});
+renderCommand(); renderRoulette();
 renderList(); renderPlan(); renderKeys(); renderRecipes(); renderRecipe(); renderPrices(); renderColl(); renderVal(); applyCView();
-{ const tb = store.get('tab','plan'); show(['plan','key','barter','price','coll','val','scan'].includes(tb) ? tb : 'plan'); }
+{ const tb = store.get('tab','plan'); show(['plan','key','barter','price','coll','val','scan','command'].includes(tb) ? tb : 'plan'); }
 </script>
 </body>
 </html>

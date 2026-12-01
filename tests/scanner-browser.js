@@ -17,7 +17,7 @@ async function runScannerTests() {
     return window.RRScan;
   }
   const old = await scanner('fixtures/scanner-baseline.js'), fresh = await scanner('../scanner.js');
-  const items = window.TEST_ITEMS;
+  const items = DATA.items;
   await old.loadRefs(items); await fresh.loadRefs(items);
   const icons = {};
   for (const id of Object.keys(window.SCAN_ICONS).filter(id => items[id])) {
@@ -42,6 +42,7 @@ async function runScannerTests() {
       equal(fresh.matchItem(c,rc,w,h,rar), old.matchItem(c,rc,w,h,rar), `matching differs for ${id}`);
     });
   }
+  assert(bySize.has('1x1'), 'scanner fixtures require at least one 1x1 item with an icon');
   const id = bySize.get('1x1'), t = tile(id, 33);
   await test('identical normalized pixels skip all expensive scoring', () => {
     const first = fresh.matchItem(t.c,t.rc,t.w,t.h,t.rar), before = {...fresh.metrics};

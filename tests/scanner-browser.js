@@ -17,7 +17,7 @@ async function runScannerTests() {
     return window.RRScan;
   }
   const old = await scanner('fixtures/scanner-baseline.js'), fresh = await scanner('../scanner.js');
-  const items = window.TEST_ITEMS;
+  const items = DATA.items;
   await old.loadRefs(items); await fresh.loadRefs(items);
   const icons = {};
   for (const id of Object.keys(window.SCAN_ICONS).filter(id => items[id])) {
@@ -42,6 +42,7 @@ async function runScannerTests() {
       equal(fresh.matchItem(c,rc,w,h,rar), old.matchItem(c,rc,w,h,rar), `matching differs for ${id}`);
     });
   }
+  assert(bySize.has('1x1'), 'scanner fixtures require at least one 1x1 item with an icon');
   const id = bySize.get('1x1'), t = tile(id, 33);
   await test('identical normalized pixels skip all expensive scoring', () => {
     const first = fresh.matchItem(t.c,t.rc,t.w,t.h,t.rar), before = {...fresh.metrics};
@@ -103,5 +104,23 @@ async function runScannerTests() {
     for(let n=0;n<5;n++){const t0=performance.now();await scan.analyze(c,items);samples.push(performance.now()-t0);}
     samples.sort((a,b)=>a-b); measurements.push({scenario:'unchanged inventory / warm references',scanner:label,medianMs:+samples[2].toFixed(2)});
   }
-  return {tests,measurements};
+  const fixtures=await (await fetch('fixtures/game-images.json')).json();
+  const confusions=new Map();
+  for(const f of fixtures) await test('game capture '+f.file,async()=>{
+    assert(f.consent===true && /^[a-zA-Z0-9_-]+\.png$/.test(f.file),'invalid fixture or missing consent');
+    const im=new Image();im.src='fixtures/'+f.file;await im.decode();
+    const start=performance.now(),result=await fresh.analyze(im,items),elapsedMs=performance.now()-start;
+    const remaining=[...f.expected];let correct=0;
+    for(const item of result.items){
+      const x=item.rect.x+item.rect.w/2,y=item.rect.y+item.rect.h/2;
+      const i=remaining.findIndex(e=>e.id===item.id && x>=e.x && x<e.x+e.w && y>=e.y && y<e.y+e.h);
+      if(i>=0){remaining.splice(i,1);correct++;continue}
+      const expected=f.expected.find(e=>x>=e.x && x<e.x+e.w && y>=e.y && y<e.y+e.h);
+      if(expected && expected.id!==item.id){const pair=JSON.stringify([expected.id,item.id]);confusions.set(pair,(confusions.get(pair)||0)+1);}
+    }
+    const fp=result.items.length-correct,fn=remaining.length;
+    measurements.push({fixture:f.file,accuracy:correct/Math.max(1,correct+fp+fn),falsePositives:fp,falseNegatives:fn,elapsedMs,lowConfidence:result.items.filter(i=>i.margin<2||i.score>45).map(i=>i.id)});
+  });
+  const rankedConfusions=[...confusions].sort((a,b)=>b[1]-a[1]).map(([pair,count])=>{const [expected,detected]=JSON.parse(pair);return {expected,detected,count}});
+  return {tests,measurements,realFixtureCount:fixtures.length,rankedConfusions};
 }

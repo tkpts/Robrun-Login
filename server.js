@@ -30,7 +30,7 @@ async function db(pathname, options = {}) {
     const detail = (await response.text()).replace(/\s+/g, ' ').trim().slice(0, 500);
     throw new Error(`Database request failed (${response.status})${detail ? `: ${detail}` : ''}`);
   }
-  return response.status === 204 ? null : response.json();
+  const body=await response.text(); return body ? JSON.parse(body) : null;
 }
 async function allUsers() { return remoteDb ? (await db('app_users?select=*')).map(toUser) : localUsers().map(toUser); }
 async function userById(id) { return (await allUsers()).find(user => user.id === id) || null; }
@@ -45,20 +45,32 @@ function sameSignature(left, right) { const a = Buffer.from(left || ''); const b
 function makeSession(user) { const value = Buffer.from(JSON.stringify({ id: user.id, exp: Date.now() + SESSION_TTL })).toString('base64url'); return `${value}.${sign(value)}`; }
 async function sessionUser(req) { const token = parseCookies(req).rr_session; const [value, signature] = String(token || '').split('.'); if (!value || !signature || !AUTH_SECRET || !sameSignature(signature, sign(value))) return null; try { const payload = JSON.parse(Buffer.from(value, 'base64url').toString()); if (!payload.exp || payload.exp < Date.now()) return null; const user = await userById(payload.id); return user && user.active && !user.banned ? user : null; } catch { return null; } }
 function json(res, status, body, headers = {}) { res.writeHead(status, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...headers }); res.end(JSON.stringify(body)); }
-function readBody(req) { return new Promise((resolve, reject) => { let body = ''; req.on('data', part => { body += part; if (body.length > 20000) req.destroy(); }); req.on('end', () => { try { resolve(body ? JSON.parse(body) : {}); } catch { reject(new Error('Invalid JSON')); } }); req.on('error', reject); }); }
+function readBody(req) { return new Promise((resolve, reject) => { let body = ''; req.on('data', part => { body += part; if (Buffer.byteLength(body)>200000) { reject(Object.assign(Error(),{status:413})); req.destroy(); } }); req.on('end', () => { try { const data=JSON.parse(body||'{}'); if(!data || typeof data!=='object' || Array.isArray(data)) throw Error(); resolve(data); } catch { reject(Object.assign(Error(),{status:400})); } }); req.on('error', reject); }); }
 function validUsername(value) { return /^[a-zA-Z0-9_.-]{3,32}$/.test(value); }
 function validPassword(value) { return typeof value === 'string' && value.length >= 8 && value.length <= 128; }
 async function requireAdmin(req, res) { const user = await sessionUser(req); if (!user || user.role !== 'admin') { json(res, 403, { error: 'Admin access required' }); return null; } return user; }
 
+const plannerApi=require('./planner-api')({db,remoteDb,DATA_DIR,sessionUser,json,readBody});
+const attempts=new Map();
+setInterval(()=>{for(const [key,entry] of attempts) if(entry.until<=Date.now()) attempts.delete(key)},60000).unref();
 async function api(req, res, url) {
+  if(req.method==='GET' && url.pathname==='/api/health') return json(res,200,{ok:true});
+  if(req.method==='GET' && url.pathname==='/api/ready') {try {if(remoteDb) await db('planner_progress?select=revision&limit=1',{signal:AbortSignal.timeout(3000)}); else localUsers(); return json(res,200,{ok:true})} catch {return json(res,503,{ok:false})}}
+  if(req.method!=='GET' && (req.headers['sec-fetch-site']==='cross-site' || (req.headers.origin && new URL(req.headers.origin).host!==req.headers.host))) return json(res,403,{error:'Origin rejected'});
+  if(req.method==='POST' && ['/api/login','/api/register'].includes(url.pathname)){
+    const key=req.socket.remoteAddress+url.pathname; let entry=attempts.get(key);
+    if(!entry || entry.until<=Date.now()){entry={count:0,until:Date.now()+60000};attempts.set(key,entry)}
+    if(++entry.count>30) return json(res,429,{error:'Try again later'},{'Retry-After':'60'});
+  }
+  if(await plannerApi(req,res,url)!==false) return;
   if (req.method === 'GET' && url.pathname === '/api/me') { const user = await sessionUser(req); return json(res, 200, { user: user && safeUser(user) }); }
   if (req.method === 'POST' && url.pathname === '/api/register') {
     const { username = '', password = '' } = await readBody(req); const name = String(username).trim();
     if (!validUsername(name)) return json(res, 400, { error: 'Username must contain 3-32 letters, numbers, _, -, or .' });
     if (!validPassword(password)) return json(res, 400, { error: 'Password must be at least 8 characters' });
-    if (await userByUsername(name)) return json(res, 409, { error: 'Username already exists' });
+    if (await userByUsername(name)) return json(res, 201, { ok:true });
     const user = { id: crypto.randomUUID(), username: name, passwordHash: await hashPassword(password), role: (await allUsers()).length ? 'user' : 'admin', active: true, banned: false, bannedAt: null, bannedReason: '', createdAt: new Date().toISOString() };
-    await createUser(user); return json(res, 201, { user: safeUser(user), firstAdmin: user.role === 'admin' });
+    await createUser(user); return json(res, 201, { ok:true });
   }
   if (req.method === 'POST' && url.pathname === '/api/login') {
     const { username = '', password = '' } = await readBody(req); const user = await userByUsername(String(username).trim());
@@ -74,12 +86,14 @@ async function api(req, res, url) {
     if (typeof body.active === 'boolean') target.active = body.active; if (['user', 'admin'].includes(body.role)) target.role = body.role;
     if (typeof body.banned === 'boolean') { target.banned = body.banned; target.bannedAt = body.banned ? new Date().toISOString() : null; target.bannedReason = body.banned ? String(body.bannedReason || '').trim().slice(0, 300) : ''; }
     if (body.password !== undefined) { if (!validPassword(body.password)) return json(res, 400, { error: 'Password must be at least 8 characters' }); target.passwordHash = await hashPassword(body.password); }
+    const audit={actor:actor.id,target:target.id,fields:['role','active','banned','password'].filter(k=>Object.hasOwn(body,k))};
+    if(remoteDb) await db('admin_audit',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify(audit)}); else fs.appendFileSync(path.join(DATA_DIR,'audit.jsonl'),JSON.stringify({...audit,time:new Date().toISOString()})+'\n',{mode:0o600});
     await updateUser(target); return json(res, 200, { user: safeUser(target) });
   }
   return false;
 }
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.css': 'text/css; charset=utf-8', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml' };
-const server = http.createServer(async (req, res) => { try { const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`); if (url.pathname.startsWith('/api/')) { const result = await api(req, res, url); if (result !== false) return; return json(res, 404, { error: 'Not found' }); } const pathname = url.pathname === '/' ? '/robrun_planner.html' : url.pathname; const viewer = await sessionUser(req); if ((pathname === '/robrun_planner.html' || pathname === '/admin.html') && !viewer) { res.writeHead(302, { Location: '/login.html', 'Cache-Control': 'no-store' }); return res.end(); } if (pathname === '/admin.html' && viewer.role !== 'admin') { res.writeHead(302, { Location: '/robrun_planner.html', 'Cache-Control': 'no-store' }); return res.end(); } if (pathname.startsWith('/data/')) { res.writeHead(404); return res.end('Not found'); } const file = path.resolve(ROOT, '.' + decodeURIComponent(pathname)); if (!file.startsWith(ROOT + path.sep) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end('Not found'); } res.writeHead(200, { 'Content-Type': TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream', 'X-Content-Type-Options': 'nosniff' }); fs.createReadStream(file).pipe(res); } catch (error) { console.error(error); if (!res.headersSent) json(res, 500, { error: 'Server error' }); else res.end(); } });
+const server = http.createServer(async (req, res) => { const requestId=crypto.randomUUID(); res.setHeader("X-Request-ID",requestId); res.setHeader("X-Frame-Options","DENY"); res.setHeader("Referrer-Policy","same-origin"); try { const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`); if (url.pathname.startsWith('/api/')) { const result = await api(req, res, url); if (result !== false) return; return json(res, 404, { error: 'Not found' }); } const pathname = url.pathname === '/' ? '/robrun_planner.html' : url.pathname; if (!/^\/(?:robrun_planner\.html|login\.html|admin\.html|(?:admin|auth|scanner|scanner-live|scanner_icons|planner-data|planner-sync|progress-values|feedback-admin)\.js|robrun_data\.json|img\/[\w.-]+\.webp)$/.test(pathname)) return json(res,404,{error:'Not found'}); const viewer = ['/admin.html','/robrun_planner.html'].includes(pathname) ? await sessionUser(req) : null; if ((pathname === '/robrun_planner.html' || pathname === '/admin.html') && !viewer) { res.writeHead(302, { Location: '/login.html', 'Cache-Control': 'no-store' }); return res.end(); } if (pathname === '/admin.html' && viewer.role !== 'admin') { res.writeHead(302, { Location: '/robrun_planner.html', 'Cache-Control': 'no-store' }); return res.end(); } if (pathname.startsWith('/data/')) { res.writeHead(404); return res.end('Not found'); } const file = path.resolve(ROOT, '.' + decodeURIComponent(pathname)); if (!file.startsWith(ROOT + path.sep) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end('Not found'); } res.writeHead(200, { 'Cache-Control':'private, no-cache', 'Content-Type': TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream', 'X-Content-Type-Options': 'nosniff' }); if(pathname==='/robrun_planner.html') return res.end(fs.readFileSync(file,'utf8').replace('data-account=""','data-account="'+viewer.id+'"')); fs.createReadStream(file).pipe(res); } catch (error) { console.error(JSON.stringify({event:'request_failed',requestId,status:error.status||500})); if (!res.headersSent) json(res, error.status||500, { error: 'Server error' }); else res.end(); } });
 if (!remoteDb) ensureUsers();
 const HOST = process.env.HOST || (isProduction ? '0.0.0.0' : '127.0.0.1');
 server.listen(PORT, HOST, () => console.log(`ROB RUN is running at http://${HOST}:${PORT}/login.html (${remoteDb ? 'Supabase' : 'local file'} database)`));

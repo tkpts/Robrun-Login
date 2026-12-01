@@ -1,0 +1,56 @@
+﻿name: Planner checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: for file in *.js tests/*.cjs tests/*.js; do node --check "$file" || exit 1; done
+      - run: node --test tests/*.test.cjs
+  canvas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tests/run-browser-tests.cjs
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+          SCANNER_REPORT: scanner-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scanner-report
+          path: scanner-report.json
+  restore:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: ci
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Migrate, exercise access controls and restore
+        env:
+          DB: ${{ job.services.postgres.id }}
+        run: |
+          sql() { docker exec -i "$DB" psql -U postgres -v ON_ERROR_STOP=1 "$@"; }
+          sql -c 'create role anon; create role authenticated; create role service_role bypassrls'
+          sql < supabase/schema.sql
+          sql < supabase/tkpts.sql
+          sql < supabase/tkpts.sql
+          sql -c "insert into app_users(id,username,password_hash) values ('00000000-0000-4000-8000-000000000001','fixture','fixture')"
+          sql -c "set role service_role; insert into planner_progress values ('00000000-0000-4000-8000-000000000001','sel','[]',1)"
+          if sql -c 'set role anon; select * from planner_progress'; then exit 1; fi
+          docker exec "$DB" pg_dump -U postgres -Fc postgres > fixture.dump
+          sql -c 'create database restored'
+          docker exec -i "$DB" pg_restore --exit-on-error -U postgres -d restored < fixture.dump
+          test "$(sql -At -d restored -c 'select count(*) from planner_progress where revision=1')" = 1

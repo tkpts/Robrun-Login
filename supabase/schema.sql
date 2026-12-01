@@ -11,8 +11,3 @@ create table if not exists public.app_users (
 );
 
 alter table public.app_users enable row level security;
-
--- This application accesses accounts only from server.js using the Supabase
--- secret/service key. Do not grant these privileges to anon or authenticated;
--- browser clients never access this table directly.
-grant select, insert, update on table public.app_users to service_role;

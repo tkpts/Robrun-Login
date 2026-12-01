@@ -3,7 +3,8 @@ services:
     name: robrun-assistant
     runtime: docker
     plan: free
-    healthCheckPath: /login.html
+    autoDeployTrigger: checksPass
+    healthCheckPath: /api/ready
     envVars:
       - key: NODE_ENV
         value: production

@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.join(__dirname, '..');
-const html = fs.readFileSync(path.join(root, 'robrun_planner.html'), 'utf8');
+const html = fs.readFileSync(path.join(root, 'planner-data.js'), 'utf8');
 const imageIds = [...new Set([...html.matchAll(/"img":"img\/([^"\\]+)\.webp"/g)].map(match => match[1]))];
 
 test('every item image rendered from planner data exists locally', () => {

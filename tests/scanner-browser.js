@@ -92,9 +92,11 @@ async function runScannerTests() {
     await test(`full analysis preserves panels, coordinates, IDs, scores and margins (${pitch}px / ${offset}px)`, async () => {
       const c=inventory(pitch,offset), want=await old.analyze(c,items), got=await fresh.analyze(c,items);
       assert(want.panels.length && want.items.length, 'synthetic fixture did not exercise detection and matching');
-      equal(got,want,'full analysis differs from baseline');
+      const {layout, ...result} = got;
+      equal(result,want,'full analysis differs from baseline');
+      equal(layout, { W: got.W, H: got.H, P: got.P, panels: got.panels }, 'reusable layout differs from detected layout');
       const before=fresh.metrics.score;
-      equal(await fresh.analyze(c,items),want,'repeated analysis differs');
+      equal(await fresh.analyze(c,items),got,'repeated analysis differs');
       assert(fresh.metrics.score===before,'unchanged full analysis repeated matching work');
     });
   }
